@@ -1,0 +1,421 @@
+AC_Name,AC_No,Type,District,Winning_Candidate,Party,Total_Electors,Total_Votes,Poll%,Margin,Margin%,winner_alliance,urban_rural,Year,Margin_%,Turnout_%,Swing_Margin,Swing_Turnout
+Adoor,115,SC,Pathanamthitta,Chittayam Gopakumar,Communist Party Of India,194044,135057,69.60,607,0.40,LDF,0,2011,0.4,69.6,0.0,0.0
+Adoor,115,SC,Pathanamthitta,Chittayam Gopakumar,Communist Party Of India,206692,154346,74.70,25460,16.50,LDF,0,2016,16.5,74.7,16.1,5.1000000000000085
+Adoor,115,SC,Pathanamthitta,Chittayam Gopakumar,Communist Party Of India,204205,154817,75.80,2919,1.90,LDF,0,2021,1.9,75.8,-14.6,1.0999999999999943
+Alappuzha,104,GEN,Alappuzha,Dr.T.M.Thomas Isaac,Communist Party Of India (MARXIST),173942,141243,81.20,16342,11.60,LDF,1,2011,11.6,81.2,0.0,0.0
+Alappuzha,104,GEN,Alappuzha,Dr.T.M.Thomas Isaac,Communist Party Of India (Marxist),193148,155294,80.40,31032,20.00,LDF,1,2016,20.0,80.4,8.4,-0.7999999999999972
+Alappuzha,104,GEN,Alappuzha,P.P Chitharanjan,Communist Party Of India (Marxist),194187,157357,81.00,11644,7.40,LDF,1,2021,7.4,81.0,-12.6,0.5999999999999943
+Alathur,60,GEN,Palakkad,M.Chandran,Communist Party Of India (MARXIST),152827,116045,75.90,24741,21.30,LDF,0,2011,21.3,75.9,0.0,0.0
+Alathur,60,GEN,Palakkad,K.D.Prasenan,Communist Party Of India (Marxist),164798,127563,77.40,36060,28.30,LDF,0,2016,28.3,77.4,7.0,1.5
+Alathur,60,GEN,Palakkad,K.D.Prasenan,Communist Party Of India (Marxist),164415,134583,81.90,34118,25.40,LDF,0,2021,25.4,81.9,-2.900000000000002,4.5
+Aluva,76,GEN,Ernakulam,Anwar Sadath,Indian National Congress,158919,127870,80.50,13214,10.30,UDF,1,2011,10.3,80.5,0.0,0.0
+Aluva,76,GEN,Ernakulam,Anwar Sadath,Indian National Congress,176344,146055,82.80,18835,12.90,UDF,1,2016,12.9,82.8,2.5999999999999996,2.299999999999997
+Aluva,76,GEN,Ernakulam,Anwar Sadath,Indian National Congress,182360,149489,82.00,18886,12.60,UDF,1,2021,12.6,82.0,-0.3000000000000007,-0.7999999999999972
+Ambalapuzha,105,GEN,Alappuzha,G.Sudhakaran,Communist Party Of India (MARXIST),146890,116966,79.60,16580,14.20,LDF,0,2011,14.2,79.6,0.0,0.0
+Ambalapuzha,105,GEN,Alappuzha,G.Sudhakaran,Communist Party Of India (Marxist),168306,132667,78.80,22621,17.10,LDF,0,2016,17.1,78.8,2.900000000000002,-0.7999999999999972
+Ambalapuzha,105,GEN,Alappuzha,H.Salam,Communist Party Of India (Marxist),171291,136430,79.60,11125,8.20,LDF,0,2021,8.2,79.6,-8.900000000000002,0.7999999999999972
+Angamaly,75,GEN,Ernakulam,Advocate Jose Thettayil,Janata Dal (Secular),152370,124086,81.40,7170,5.80,LDF,1,2011,5.8,81.4,0.0,0.0
+Angamaly,75,GEN,Ernakulam,Roji M John,Indian National Congress,163530,135346,82.80,9186,6.80,UDF,1,2016,6.8,82.8,1.0,1.3999999999999915
+Angamaly,75,GEN,Ernakulam,Roji M John,Indian National Congress,166980,137328,82.20,15929,11.60,UDF,1,2021,11.6,82.2,4.8,-0.5999999999999943
+Aranmula,113,GEN,Pathanamthitta,Adv.K.Sivadasan Nair,Indian National Congress,207256,135975,65.60,6511,4.80,UDF,0,2011,4.8,65.6,0.0,0.0
+Aranmula,113,GEN,Pathanamthitta,Veena George,Communist Party Of India (Marxist),226324,160863,71.10,7646,4.80,LDF,0,2016,4.8,71.1,0.0,5.5
+Aranmula,113,GEN,Pathanamthitta,Veena George,Communist Party Of India (Marxist),228468,161291,70.60,19003,11.80,LDF,0,2021,11.8,70.6,7.000000000000001,-0.5
+Aroor,102,GEN,Alappuzha,Adv.Am.Ariff,Communist Party Of India (MARXIST),174130,146676,84.20,16852,11.50,LDF,1,2011,11.5,84.2,0.0,0.0
+Aroor,102,GEN,Alappuzha,Adv.A.M.Ariff,Communist Party Of India (Marxist),188450,161139,85.50,38519,23.90,LDF,1,2016,23.9,85.5,12.399999999999999,1.2999999999999972
+Aroor,102,GEN,Alappuzha,Daleema,Communist Party Of India (Marxist),190134,163645,86.10,7013,4.30,LDF,1,2021,4.3,86.1,-19.599999999999998,0.5999999999999943
+Aruvikkara,136,GEN,Thiruvananthapuram,G. Karthikeyen,Indian National Congress,165638,116418,70.30,10674,9.20,UDF,1,2011,9.2,70.3,0.0,0.0
+Aruvikkara,136,GEN,Thiruvananthapuram,K.S. Sabarinadhan,Indian National Congress,188347,143125,76.00,21314,14.90,UDF,1,2016,14.9,76.0,5.700000000000001,5.700000000000003
+Aruvikkara,136,GEN,Thiruvananthapuram,Adv. G. Steephen,Communist Party Of India (Marxist),190088,144808,76.20,5046,3.50,LDF,1,2021,3.5,76.2,-11.4,0.20000000000000284
+Attingal,128,SC,Thiruvananthapuram,Advocate. B. Satyan,Communist Party Of India (MARXIST),171684,114638,66.80,30065,26.20,LDF,1,2011,26.2,66.8,0.0,0.0
+Attingal,128,SC,Thiruvananthapuram,Adv.B.Satyan,Communist Party Of India (Marxist),198146,136870,69.10,40383,29.50,LDF,1,2016,29.5,69.1,3.3000000000000007,2.299999999999997
+Attingal,128,SC,Thiruvananthapuram,O S Ambika,Communist Party Of India (Marxist),195949,146555,74.80,31636,21.60,LDF,1,2021,21.6,74.8,-7.899999999999999,5.700000000000003
+Azhikode,10,GEN,Kannur,K.M.Shaji,Muslim League Kerala State Committee,147782,121832,82.40,493,0.40,UDF,1,2011,0.4,82.4,0.0,0.0
+Azhikode,10,GEN,Kannur,K M Shaji,Indian Union Muslim League,172205,141045,81.90,2287,1.60,UDF,1,2016,1.6,81.9,1.2000000000000002,-0.5
+Azhikode,10,GEN,Kannur,K V Sumesh,Communist Party Of India (Marxist),172328,144380,83.80,6141,4.30,LDF,1,2021,4.3,83.8,2.6999999999999997,1.8999999999999915
+Balusseri,25,SC,Kozhikode,Purushan Kadalundi,Communist Party Of India (MARXIST),185134,151004,81.60,8882,5.90,LDF,0,2011,5.9,81.6,0.0,0.0
+Balusseri,25,SC,Kozhikode,Purushuan Kadalundi,Communist Party Of India (Marxist),208174,173930,83.60,15464,8.90,LDF,0,2016,8.9,83.6,3.0,2.0
+Balusseri,25,SC,Kozhikode,Adv. K.M. Sachindev,Communist Party Of India (Marxist),215827,181523,84.10,20372,11.20,LDF,0,2021,11.2,84.1,2.299999999999999,0.5
+Beypore,29,GEN,Kozhikode,Elamaram Kareem,Communist Party Of India (MARXIST),164045,129390,78.90,5316,4.10,LDF,1,2011,4.1,78.9,0.0,0.0
+Beypore,29,GEN,Kozhikode,Mammed Koya V K C,Communist Party Of India (Marxist),190888,155104,81.30,14363,9.30,LDF,1,2016,9.3,81.3,5.200000000000001,2.3999999999999915
+Beypore,29,GEN,Kozhikode,Adv. P. A  Mohamed Riyas,Communist Party Of India (Marxist),194583,164589,84.60,28747,17.50,LDF,1,2021,17.5,84.6,8.2,3.299999999999997
+Chadayamangalam,122,GEN,Kollam,Mullakkara Ratnakaran,Communist Party Of India,177610,127429,71.70,23624,18.50,LDF,0,2011,18.5,71.7,0.0,0.0
+Chadayamangalam,122,GEN,Kollam,Retnakaran,Communist Party Of India,195813,144442,73.80,21928,15.20,LDF,0,2016,15.2,73.8,-3.3000000000000007,2.0999999999999943
+Chadayamangalam,122,GEN,Kollam,J.Chinchurani,Communist Party Of India,197285,146492,74.30,13678,9.30,LDF,0,2021,9.3,74.3,-5.899999999999999,0.5
+Chalakkudy,72,GEN,Thrissur,Devassy.B.D.,Communist Party Of India (MARXIST),172679,132037,76.50,2549,1.90,LDF,1,2011,1.9,76.5,0.0,0.0
+Chalakkudy,72,GEN,Thrissur,B. D. Devassy,Communist Party Of India (Marxist),190396,149655,78.60,26648,17.80,LDF,1,2016,17.8,78.6,15.9,2.0999999999999943
+Chalakkudy,72,GEN,Thrissur,Saneeshkumar Joseph,Indian National Congress,185970,142154,76.40,1057,0.70,UDF,1,2021,0.7,76.4,-17.1,-2.1999999999999886
+Changanassery,99,GEN,Kottayam,C.F Thomas,Kerala Congress(M),149193,108257,72.60,2554,2.40,UDF,1,2011,2.4,72.6,0.0,0.0
+Changanassery,99,GEN,Kottayam,C F Thomas,Kerala Congress(M),166784,125222,75.10,1849,1.50,UDF,1,2016,1.5,75.1,-0.8999999999999999,2.5
+Changanassery,99,GEN,Kottayam,Adv. Job Maichil,Kerala Congress(M),166961,123151,73.80,6059,4.90,UDF,1,2021,4.9,73.8,3.4000000000000004,-1.2999999999999972
+Chathannur,126,GEN,Kollam,G.S.Jayalal,Communist Party Of India,160775,114298,71.10,12589,11.00,LDF,1,2011,11.0,71.1,0.0,0.0
+Chathannur,126,GEN,Kollam,G.S.Jayalal,Communist Party Of India,178941,132595,74.10,34407,25.90,LDF,1,2016,25.9,74.1,14.899999999999999,3.0
+Chathannur,126,GEN,Kollam,G.S. Jayalal,Communist Party Of India,180450,136861,75.80,17206,12.60,LDF,1,2021,12.6,75.8,-13.299999999999999,1.7000000000000028
+Chavara,117,GEN,Kollam,Shibu Baby John,Kerala Revolutionary Socialist Party(Baby John),159664,127068,79.60,6061,4.80,OTHER,1,2011,4.8,79.6,0.0,0.0
+Chavara,117,GEN,Kollam,N.Vijayan Pillai,Communist Marxist Party Kerala State Committee,175280,137519,78.50,6189,4.50,LDF,1,2016,4.5,78.5,-0.2999999999999998,-1.0999999999999943
+Chavara,117,GEN,Kollam,Dr.Sujith Vijayanpillai,Independent,174993,142179,81.20,1096,0.80,IND,1,2021,0.8,81.2,-3.7,2.700000000000003
+Chelakkara,61,SC,Thrissur,K.Radhakrishnan,Communist Party Of India (MARXIST),173746,132942,76.50,24676,18.60,LDF,0,2011,18.6,76.5,0.0,0.0
+Chelakkara,61,SC,Thrissur,U R Pradeep,Communist Party Of India (Marxist),190417,150303,78.90,10200,6.80,LDF,0,2016,6.8,78.9,-11.8,2.4000000000000057
+Chelakkara,61,SC,Thrissur,K Radhakrishnan,Communist Party Of India (Marxist),187842,152595,81.20,39400,25.80,LDF,0,2021,25.8,81.2,19.0,2.299999999999997
+Chengannur,110,GEN,Alappuzha,P.C.Vishnunath,Indian National Congress,176873,125345,70.90,12500,10.00,UDF,1,2011,10.0,70.9,0.0,0.0
+Chengannur,110,GEN,Alappuzha,Adv.K.K.Ramachandran Nair,Communist Party Of India (Marxist),195493,145155,74.30,7983,5.50,LDF,1,2016,5.5,74.3,-4.5,3.3999999999999915
+Chengannur,110,GEN,Alappuzha,Saji Cherian,Communist Party Of India (Marxist),200173,146680,73.30,32093,21.90,LDF,1,2021,21.9,73.3,16.4,-1.0
+Cherthala,103,GEN,Alappuzha,P.Thilothaman,Communist Party Of India,190806,162283,85.10,18315,11.30,LDF,1,2011,11.3,85.1,0.0,0.0
+Cherthala,103,GEN,Alappuzha,P.Thilothaman,Communist Party Of India,204549,176968,86.50,7196,4.10,LDF,1,2016,4.1,86.5,-7.200000000000001,1.4000000000000057
+Cherthala,103,GEN,Alappuzha,P Prasad,Communist Party Of India,205890,177495,86.20,6148,3.50,LDF,1,2021,3.5,86.2,-0.5999999999999996,-0.29999999999999716
+Chirayinkeezhu,129,SC,Thiruvananthapuram,V.Sasi,Communist Party Of India,169988,112603,66.20,12225,10.90,LDF,0,2011,10.9,66.2,0.0,0.0
+Chirayinkeezhu,129,SC,Thiruvananthapuram,V. Sasi,Communist Party Of India,196776,137288,69.80,14322,10.40,LDF,0,2016,10.4,69.8,-0.5,3.5999999999999943
+Chirayinkeezhu,129,SC,Thiruvananthapuram,V. Sasi,Communist Party Of India,192699,144322,74.90,14017,9.70,LDF,0,2021,9.7,74.9,-0.7000000000000011,5.1000000000000085
+Chittur,58,GEN,Palakkad,K.Achuthan,Indian National Congress,167800,136199,81.20,12330,9.10,UDF,0,2011,9.1,81.2,0.0,0.0
+Chittur,58,GEN,Palakkad,K Krishnankutty,Janata Dal (Secular),185675,153020,82.40,7285,4.80,LDF,0,2016,4.8,82.4,-4.3,1.2000000000000028
+Chittur,58,GEN,Palakkad,K. Krishnankutty,Janata Dal (Secular),181124,151620,83.70,33878,22.30,LDF,0,2021,22.3,83.7,17.5,1.2999999999999972
+Devikulam,88,SC,Idukki,S. Rajendran,Communist Party Of India (MARXIST),147855,107059,72.40,4078,3.80,LDF,0,2011,3.8,72.4,0.0,0.0
+Devikulam,88,SC,Idukki,S Rajendran,Communist Party Of India (Marxist),164701,116461,70.70,5782,5.00,LDF,0,2016,5.0,70.7,1.2000000000000002,-1.7000000000000028
+Devikulam,88,SC,Idukki,Adv. A. Raja,Communist Party Of India (Marxist),168875,114967,68.10,7848,6.80,LDF,0,2021,6.8,68.1,1.7999999999999998,-2.6000000000000085
+Dharmadam,12,GEN,Kannur,K.K. Narayanan,Communist Party Of India (MARXIST),163674,136177,83.20,15162,11.10,LDF,1,2011,11.1,83.2,0.0,0.0
+Dharmadam,12,GEN,Kannur,Pinarayi Vijayan,Communist Party Of India (Marxist),182266,153012,83.90,36905,24.10,LDF,1,2016,24.1,83.9,13.000000000000002,0.7000000000000028
+Dharmadam,12,GEN,Kannur,Pinarayi Vijayan,Communist Party Of India (Marxist),184844,159847,86.50,50123,31.40,LDF,1,2021,31.4,86.5,7.299999999999997,2.5999999999999943
+Elathur,26,GEN,Kozhikode,A.K. Saseendran,Nationalist Congress Party,162835,133906,82.20,14654,10.90,UDF,1,2011,10.9,82.2,0.0,0.0
+Elathur,26,GEN,Kozhikode,A K Saseendran,Nationalist Congress Party,187392,156020,83.30,29057,18.60,UDF,1,2016,18.6,83.3,7.700000000000001,1.0999999999999943
+Elathur,26,GEN,Kozhikode,A .K Saseendran,Nationalist Congress Party,194090,163366,84.20,38502,23.60,UDF,1,2021,23.6,84.2,5.0,0.9000000000000057
+Eranad,34,GEN,Malappuram,P.K.Basheer,Muslim League Kerala State Committee,141833,114435,80.70,11246,9.80,UDF,0,2011,9.8,80.7,0.0,0.0
+Eranad,34,GEN,Malappuram,P.K Basheer,Indian Union Muslim League,165869,135389,81.60,12893,9.50,UDF,0,2016,9.5,81.6,-0.3000000000000007,0.8999999999999915
+Eranad,34,GEN,Malappuram,P.K. Basheer,Indian Union Muslim League,171167,142636,83.30,22546,15.80,UDF,0,2021,15.8,83.3,6.300000000000001,1.7000000000000028
+Eranakulam,82,GEN,Ernakulam,Hibi Eden,Indian National Congress,135675,97297,71.70,32437,33.30,UDF,1,2011,33.3,71.7,0.0,0.0
+Eranakulam,82,GEN,Ernakulam,Hibi Eden,Indian National Congress,153884,109568,71.20,21949,20.00,UDF,1,2016,20.0,71.2,-13.299999999999997,-0.5
+Eranakulam,82,GEN,Ernakulam,T. J. Vinod,Indian National Congress,152489,109386,71.70,10970,10.00,UDF,1,2021,10.0,71.7,-10.0,0.5
+Eravipuram,125,GEN,Kollam,A.A. Azeez,Revolutionary Socialist Party,153565,104645,68.10,8012,7.70,OTHER,1,2011,7.7,68.1,0.0,0.0
+Eravipuram,125,GEN,Kollam,M. Noushad,Communist Party Of India (Marxist),169999,124021,73.00,28803,23.20,LDF,1,2016,23.2,73.0,15.5,4.900000000000006
+Eravipuram,125,GEN,Kollam,M. Noushad,Communist Party Of India (Marxist),170142,126310,74.20,28121,22.30,LDF,1,2021,22.3,74.2,-0.8999999999999986,1.2000000000000028
+Ettumanoor,96,GEN,Kottayam,Adv. K. Suresh Kurup,Communist Party Of India (MARXIST),150807,118257,78.40,1801,1.50,LDF,1,2011,1.5,78.4,0.0,0.0
+Ettumanoor,96,GEN,Kottayam,Suresh Kurup,Communist Party Of India (Marxist),164993,131704,79.80,8899,6.80,LDF,1,2016,6.8,79.8,5.3,1.3999999999999915
+Ettumanoor,96,GEN,Kottayam,V N Vasavan,Communist Party Of India (Marxist),161816,125387,77.50,14303,11.40,LDF,1,2021,11.4,77.5,4.6000000000000005,-2.299999999999997
+Guruvayoor,63,GEN,Thrissur,K.V.Abdul Khader,Communist Party Of India (MARXIST),178144,128276,72.00,9968,7.80,LDF,1,2011,7.8,72.0,0.0,0.0
+Guruvayoor,63,GEN,Thrissur,K.V. Abdul Khader,Communist Party Of India (Marxist),201749,147045,72.90,15098,10.30,LDF,1,2016,10.3,72.9,2.500000000000001,0.9000000000000057
+Guruvayoor,63,GEN,Thrissur,N.K.Akbar,Communist Party Of India (Marxist),195371,145752,74.60,18268,12.50,LDF,1,2021,12.5,74.6,2.1999999999999993,1.6999999999999886
+Haripad,107,GEN,Alappuzha,Ramesh Chennithala,Indian National Congress,171834,134680,78.40,5520,4.10,UDF,1,2011,4.1,78.4,0.0,0.0
+Haripad,107,GEN,Alappuzha,Ramesh Chennithala,Indian National Congress,184368,148511,80.60,18621,12.50,UDF,1,2016,12.5,80.6,8.4,2.1999999999999886
+Haripad,107,GEN,Alappuzha,Ramesh Chennithala,Indian National Congress,187659,150087,80.00,13666,9.10,UDF,1,2021,9.1,80.0,-3.4000000000000004,-0.5999999999999943
+Idukki,91,GEN,Idukki,"Roshy Augustine,",Kerala Congress(M),169984,119773,70.50,15806,13.20,UDF,0,2011,13.2,70.5,0.0,0.0
+Idukki,91,GEN,Idukki,Roshy  Augustine,Kerala Congress(M),183876,140845,76.60,9333,6.60,UDF,0,2016,6.6,76.6,-6.6,6.099999999999994
+Idukki,91,GEN,Idukki,Roshy Augustine,Kerala Congress(M),181416,130674,72.00,5573,4.30,UDF,0,2021,4.3,72.0,-2.3,-4.599999999999994
+Irikkur,9,GEN,Kannur,K. C. Joseph,Indian National Congress,169262,130703,77.20,11757,9.00,UDF,0,2011,9.0,77.2,0.0,0.0
+Irikkur,9,GEN,Kannur,K C Joseph,Indian National Congress,187023,147519,78.90,9647,6.50,UDF,0,2016,6.5,78.9,-2.5,1.7000000000000028
+Irikkur,9,GEN,Kannur,Adv. Sajeev Joseph,Indian National Congress,188918,152057,80.50,10010,6.60,UDF,0,2021,6.6,80.5,0.09999999999999964,1.5999999999999943
+Irinjalakkuda,70,GEN,Thrissur,Adv.Thomas Unniyadan,Kerala Congress(M),174216,132379,76.00,12404,9.40,UDF,1,2011,9.4,76.0,0.0,0.0
+Irinjalakkuda,70,GEN,Thrissur,Prof. K.U. Arunan,Communist Party Of India (Marxist),191743,148467,77.40,2711,1.80,LDF,1,2016,1.8,77.4,-7.6000000000000005,1.4000000000000057
+Irinjalakkuda,70,GEN,Thrissur,R Bindu,Communist Party Of India (Marxist),187887,154589,82.30,5949,3.80,LDF,1,2021,3.8,82.3,1.9999999999999998,4.8999999999999915
+Kaduthuruthy,94,GEN,Kottayam,Adv.Mons Joseph,Kerala Congress(M),171486,122026,71.20,23057,18.90,UDF,0,2011,18.9,71.2,0.0,0.0
+Kaduthuruthy,94,GEN,Kottayam,Adv. Mons Joseph,Kerala Congress(M),182300,125639,68.90,42256,33.60,UDF,0,2016,33.6,68.9,14.700000000000003,-2.299999999999997
+Kaduthuruthy,94,GEN,Kottayam,Adv. Mons Joseph,Kerala Congress,181208,130680,72.10,4256,3.30,UDF,0,2021,3.3,72.1,-30.3,3.1999999999999886
+Kaipamangalam,69,GEN,Thrissur,Adv.V S Sunilkumar,Communist Party Of India,151356,117110,77.40,13570,11.60,LDF,0,2011,11.6,77.4,0.0,0.0
+Kaipamangalam,69,GEN,Thrissur,E T Taison Master,Communist Party Of India,169809,134161,79.00,33440,24.90,LDF,0,2016,24.9,79.0,13.299999999999999,1.5999999999999943
+Kaipamangalam,69,GEN,Thrissur,E T Taison Master,Communist Party Of India,161184,135617,84.10,22698,16.70,LDF,0,2021,16.7,84.1,-8.2,5.099999999999994
+Kalamassery,77,GEN,Ernakulam,V. K. Ebrahim Kunju,Muslim League Kerala State Committee,165105,131676,79.80,7789,5.90,UDF,1,2011,5.9,79.8,0.0,0.0
+Kalamassery,77,GEN,Ernakulam,V K Ibrahim Kunju,Indian Union Muslim League,190374,153801,80.80,12118,7.90,UDF,1,2016,7.9,80.8,2.0,1.0
+Kalamassery,77,GEN,Ernakulam,P. Rajeeve,Communist Party Of India (Marxist),189160,154345,81.60,15336,9.90,LDF,1,2021,9.9,81.6,2.0,0.7999999999999972
+Kalliasseri,7,GEN,Kannur,T.V. Rajesh,Communist Party Of India (MARXIST),157384,124854,79.30,29946,24.00,LDF,0,2011,24.0,79.3,0.0,0.0
+Kalliasseri,7,GEN,Kannur,T V Rajesh,Communist Party Of India (Marxist),175909,138127,78.50,42891,31.10,LDF,0,2016,31.1,78.5,7.100000000000001,-0.7999999999999972
+Kalliasseri,7,GEN,Kannur,M Vijin,Communist Party Of India (Marxist),175316,144919,82.70,44393,30.60,LDF,0,2021,30.6,82.7,-0.5,4.200000000000003
+Kalpetta,19,GEN,Wayanad,M.V Sreyamskumar,Socialist Janta (DEMOCRATIC),170245,126584,74.40,18169,14.40,OTHER,0,2011,14.4,74.4,0.0,0.0
+Kalpetta,19,GEN,Wayanad,C K Saseendran,Communist Party Of India (Marxist),190643,149735,78.50,13083,8.70,LDF,0,2016,8.7,78.5,-5.700000000000001,4.099999999999994
+Kalpetta,19,GEN,Wayanad,Adv.T Siddiqu,Indian National Congress,195211,151381,77.50,5470,3.60,UDF,0,2021,3.6,77.5,-5.1,-1.0
+Kanhangad,4,GEN,Kasaragod,E.Chandrashekharan,Communist Party Of India,178186,139841,78.50,12178,8.70,LDF,1,2011,8.7,78.5,0.0,0.0
+Kanhangad,4,GEN,Kasaragod,E.Chandrashekaran,Communist Party Of India,204445,160333,78.40,26011,16.20,LDF,1,2016,16.2,78.4,7.5,-0.09999999999999432
+Kanhangad,4,GEN,Kasaragod,E Chandrashekaran,Communist Party Of India,209571,166198,79.30,27139,16.30,LDF,1,2021,16.3,79.3,0.10000000000000142,0.8999999999999915
+Kanjirappally,100,GEN,Kottayam,Dr. N.Jayaraj,Kerala Congress(M),161648,113141,70.00,12206,10.80,UDF,0,2011,10.8,70.0,0.0,0.0
+Kanjirappally,100,GEN,Kottayam,Dr. N Jayaraj,Kerala Congress(M),178643,136090,76.20,3890,2.90,UDF,0,2016,2.9,76.2,-7.9,6.200000000000003
+Kanjirappally,100,GEN,Kottayam,Dr.N.Jayaraj,Kerala Congress(M),178911,137079,76.60,13703,10.00,UDF,0,2021,10.0,76.6,7.1,0.3999999999999915
+Kannur,11,GEN,Kannur,A.P Abdullakutty,Indian National Congress,143828,113360,78.80,6443,5.70,UDF,1,2011,5.7,78.8,0.0,0.0
+Kannur,11,GEN,Kannur,Ramachandran Kadannappalli,Congress (Secular),162198,125702,77.50,1196,1.00,UDF,1,2016,1.0,77.5,-4.7,-1.2999999999999972
+Kannur,11,GEN,Kannur,Ramachandran Kadannappalli,Congress (Secular),165259,133585,80.80,1745,1.30,UDF,1,2021,1.3,80.8,0.30000000000000004,3.299999999999997
+Karunagappally,116,GEN,Kollam,C. Divakaran,Communist Party Of India,182552,137807,75.50,14522,10.50,LDF,1,2011,10.5,75.5,0.0,0.0
+Karunagappally,116,GEN,Kollam,R.Ramachandran,Communist Party Of India,203244,161761,79.60,1759,1.10,LDF,1,2016,1.1,79.6,-9.4,4.099999999999994
+Karunagappally,116,GEN,Kollam,C. R Mahesh,Indian National Congress,204578,172834,84.50,29208,16.90,UDF,1,2021,16.9,84.5,15.799999999999999,4.900000000000006
+Kasaragod,2,GEN,Kasaragod,N.A.Nellikkunnu,Muslim League Kerala State Committee,159289,117031,73.50,9738,8.30,UDF,1,2011,8.3,73.5,0.0,0.0
+Kasaragod,2,GEN,Kasaragod,N A Nellikkunnu,Indian Union Muslim League,188848,144088,76.30,8607,6.00,UDF,1,2016,6.0,76.3,-2.3000000000000007,2.799999999999997
+Kasaragod,2,GEN,Kasaragod,N A Nellikkunnu,Indian Union Muslim League,193015,143861,74.50,12901,9.00,UDF,1,2021,9.0,74.5,3.0,-1.7999999999999972
+Kattakkada,138,GEN,Thiruvananthapuram,N Sakthan,Indian National Congress,166306,117347,70.60,12916,11.00,UDF,0,2011,11.0,70.6,0.0,0.0
+Kattakkada,138,GEN,Thiruvananthapuram,Adv. I.B. Satheesh,Communist Party Of India (Marxist),185955,142902,76.80,849,0.60,LDF,0,2016,0.6,76.8,-10.4,6.200000000000003
+Kattakkada,138,GEN,Thiruvananthapuram,Adv I B Satheesh,Communist Party Of India (Marxist),188906,144920,76.70,23231,16.00,LDF,0,2021,16.0,76.7,15.4,-0.09999999999999432
+Kayamkulam,108,GEN,Alappuzha,C.K.Sadasivan,Communist Party Of India (MARXIST),182036,139626,76.70,1315,0.90,LDF,1,2011,0.9,76.7,0.0,0.0
+Kayamkulam,108,GEN,Alappuzha,Adv.U.Prathibha Hari,Communist Party Of India (Marxist),199516,156348,78.40,11857,7.60,LDF,1,2016,7.6,78.4,6.699999999999999,1.7000000000000028
+Kayamkulam,108,GEN,Alappuzha,Adv. U. Prathibha,Communist Party Of India (Marxist),202956,160837,79.20,6298,3.90,LDF,1,2021,3.9,79.2,-3.6999999999999997,0.7999999999999972
+Kazhakkoottam,132,GEN,Thiruvananthapuram,Adv. M. A. Vaheed,Indian National Congress,163199,109498,67.10,2196,2.00,UDF,1,2011,2.0,67.1,0.0,0.0
+Kazhakkoottam,132,GEN,Thiruvananthapuram,Kadakampally Surendran,Communist Party Of India (Marxist),180984,133137,73.60,7347,5.50,LDF,1,2016,5.5,73.6,3.5,6.5
+Kazhakkoottam,132,GEN,Thiruvananthapuram,Kadakampally Surendran,Communist Party Of India (Marxist),181248,137657,75.90,23497,17.10,LDF,1,2021,17.1,75.9,11.600000000000001,2.3000000000000114
+Kochi,80,GEN,Ernakulam,Dominic Presentation,Indian National Congress,157727,105592,66.90,16503,15.60,UDF,1,2011,15.6,66.9,0.0,0.0
+Kochi,80,GEN,Ernakulam,K J Maxy,Communist Party Of India (Marxist),171216,122952,71.80,1086,0.90,LDF,1,2016,0.9,71.8,-14.7,4.8999999999999915
+Kochi,80,GEN,Ernakulam,K.J. Maxy,Communist Party Of India (Marxist),172633,128229,74.30,14079,11.00,LDF,1,2021,11.0,74.3,10.1,2.5
+Kodungallur,73,GEN,Thrissur,T.N.Prathapan,Indian National Congress,169056,128714,76.10,9432,7.30,UDF,1,2011,7.3,76.1,0.0,0.0
+Kodungallur,73,GEN,Thrissur,V R Sunilkumar,Communist Party Of India,186659,147691,79.10,22791,15.40,LDF,1,2016,15.4,79.1,8.100000000000001,3.0
+Kodungallur,73,GEN,Thrissur,Adv. V. R. Sunilkumar,Communist Party Of India,181762,148032,81.40,23893,16.10,LDF,1,2021,16.1,81.4,0.7000000000000011,2.3000000000000114
+Koduvally,31,GEN,Kozhikode,V.M.Ummer Master,Muslim League Kerala State Committee,142384,113824,79.90,16552,14.50,UDF,0,2011,14.5,79.9,0.0,0.0
+Koduvally,31,GEN,Kozhikode,Karat Razack,Independent,167480,136807,81.70,573,0.40,IND,0,2016,0.4,81.7,-14.1,1.7999999999999972
+Koduvally,31,GEN,Kozhikode,Dr. M.K Muneer,Indian Union Muslim League,172959,150885,87.20,6344,4.20,UDF,0,2021,4.2,87.2,3.8000000000000003,5.5
+Kollam,124,GEN,Kollam,P.K.Gurudasan,Communist Party Of India (MARXIST),160475,114018,71.10,8540,7.50,LDF,1,2011,7.5,71.1,0.0,0.0
+Kollam,124,GEN,Kollam,M Mukesh,Communist Party Of India (Marxist),172148,128394,74.60,17611,13.70,LDF,1,2016,13.7,74.6,6.199999999999999,3.5
+Kollam,124,GEN,Kollam,M Mukesh,Communist Party Of India (Marxist),170129,129701,76.20,2072,1.60,LDF,1,2021,1.6,76.2,-12.1,1.6000000000000085
+Kondotty,33,GEN,Malappuram,K Muhammedunni Haji,Muslim League Kerala State Committee,158057,119675,75.70,28149,23.50,UDF,0,2011,23.5,75.7,0.0,0.0
+Kondotty,33,GEN,Malappuram,T.V. Ibrahim,Indian Union Muslim League,188114,148973,79.20,10654,7.20,UDF,0,2016,7.2,79.2,-16.3,3.5
+Kondotty,33,GEN,Malappuram,T V Ibrahim,Indian Union Muslim League,196633,163591,83.20,17666,10.80,UDF,0,2021,10.8,83.2,3.6000000000000005,4.0
+Kongad,53,SC,Palakkad,K.V.Vijayadas,Communist Party Of India (MARXIST),155792,113483,72.80,3565,3.10,LDF,0,2011,3.1,72.8,0.0,0.0
+Kongad,53,SC,Palakkad,K.V.Vijayadas,Communist Party Of India (Marxist),173274,132898,76.70,13271,10.00,LDF,0,2016,10.0,76.7,6.9,3.9000000000000057
+Kongad,53,SC,Palakkad,Santhakumari K,Communist Party Of India (Marxist),174578,137555,78.80,27219,19.80,LDF,0,2021,19.8,78.8,9.8,2.0999999999999943
+Konni,114,GEN,Pathanamthitta,Adv. Adoor Prakash,Indian National Congress,182423,131053,71.80,7774,5.90,UDF,0,2011,5.9,71.8,0.0,0.0
+Konni,114,GEN,Pathanamthitta,Adoor Prakash,Indian National Congress,194721,142809,73.30,20748,14.50,UDF,0,2016,14.5,73.3,8.6,1.5
+Konni,114,GEN,Pathanamthitta,Adv. K.U Jenish Kumar,Communist Party Of India (Marxist),195688,149350,76.30,8508,5.70,LDF,0,2021,5.7,76.3,-8.8,3.0
+Kothamangalam,87,GEN,Ernakulam,Shev.T.U.Kuruvilla,Kerala Congress(M),144251,107437,74.50,12222,11.40,UDF,1,2011,11.4,74.5,0.0,0.0
+Kothamangalam,87,GEN,Ernakulam,Antony John,Communist Party Of India (Marxist),159374,127624,80.10,19282,15.10,LDF,1,2016,15.1,80.1,3.6999999999999993,5.599999999999994
+Kothamangalam,87,GEN,Ernakulam,Antony John,Communist Party Of India (Marxist),161940,136283,84.20,6605,4.80,LDF,1,2021,4.8,84.2,-10.3,4.1000000000000085
+Kottakkal,46,GEN,Malappuram,Abdussamad Samadani,Muslim League Kerala State Committee,167498,118343,70.70,35902,30.30,UDF,1,2011,30.3,70.7,0.0,0.0
+Kottakkal,46,GEN,Malappuram,Abid Hussain Thangal,Indian Union Muslim League,198778,147667,74.30,15042,10.20,UDF,1,2016,10.2,74.3,-20.1,3.5999999999999943
+Kottakkal,46,GEN,Malappuram,Prof. Abid Hussain Thangal,Indian Union Muslim League,205405,159265,77.50,16588,10.40,UDF,1,2021,10.4,77.5,0.20000000000000107,3.200000000000003
+Kottarakkara,119,GEN,Kollam,Adv:p.Aisha Potty,Communist Party Of India (MARXIST),184917,137437,74.30,20592,15.00,LDF,1,2011,15.0,74.3,0.0,0.0
+Kottarakkara,119,GEN,Kollam,Adv. P.Aisha Potty,Communist Party Of India (Marxist),198762,149771,75.40,42632,28.50,LDF,1,2016,28.5,75.4,13.5,1.1000000000000085
+Kottarakkara,119,GEN,Kollam,K N Balagopal,Communist Party Of India (Marxist),198243,148978,75.10,10814,7.30,LDF,1,2021,7.3,75.1,-21.2,-0.30000000000001137
+Kottayam,97,GEN,Kottayam,Thiruvanchoor Radhakrishnan,Indian National Congress,148225,114901,77.50,711,0.60,UDF,1,2011,0.6,77.5,0.0,0.0
+Kottayam,97,GEN,Kottayam,Thiruvanchoor Radhakrishnan,Indian National Congress,163783,128120,78.20,33632,26.30,UDF,1,2016,26.3,78.2,25.7,0.7000000000000028
+Kottayam,97,GEN,Kottayam,Thiruvanchoor Radhakrishnan,Indian National Congress,156796,121265,77.30,18743,15.50,UDF,1,2021,15.5,77.3,-10.8,-0.9000000000000057
+Kovalam,139,GEN,Thiruvananthapuram,Jameela Prakasam,Janata Dal (Secular),183615,125008,68.10,7205,5.80,LDF,1,2011,5.8,68.1,0.0,0.0
+Kovalam,139,GEN,Thiruvananthapuram,Adv.M.Vincent,Indian National Congress,206613,153121,74.10,2615,1.70,UDF,1,2016,1.7,74.1,-4.1,6.0
+Kovalam,139,GEN,Thiruvananthapuram,Adv. M. Vincent,Indian National Congress,211706,158327,74.80,11562,7.30,UDF,1,2021,7.3,74.8,5.6,0.7000000000000028
+Kozhikode North,27,GEN,Kozhikode,A. Pradeep Kumar,Communist Party Of India (MARXIST),150415,116300,77.30,8998,7.70,LDF,1,2011,7.7,77.3,0.0,0.0
+Kozhikode North,27,GEN,Kozhikode,A Pradeep Kumar,Communist Party Of India (Marxist),169103,131847,78.00,27873,21.10,LDF,1,2016,21.1,78.0,13.400000000000002,0.7000000000000028
+Kozhikode North,27,GEN,Kozhikode,Thottathil Ravindran,Communist Party Of India (Marxist),171960,137046,79.70,12928,9.40,LDF,1,2021,9.4,79.7,-11.700000000000001,1.7000000000000028
+Kozhikode South,28,GEN,Kozhikode,Dr. M.K. Muneer,Muslim League Kerala State Committee,132780,103671,78.10,1376,1.30,UDF,1,2011,1.3,78.1,0.0,0.0
+Kozhikode South,28,GEN,Kozhikode,Dr. M.K.Muneer,Indian Union Muslim League,148848,114829,77.10,6327,5.50,UDF,1,2016,5.5,77.1,4.2,-1.0
+Kozhikode South,28,GEN,Kozhikode,Ahammad Devarkovil,Indian National League,149439,118451,79.30,12459,10.50,OTHER,1,2021,10.5,79.3,5.0,2.200000000000003
+Kundara,123,GEN,Kollam,M.A. Baby,Communist Party Of India (MARXIST),178766,127924,71.60,14793,11.60,LDF,1,2011,11.6,71.6,0.0,0.0
+Kundara,123,GEN,Kollam,J.Mercy Kutty Amma,Communist Party Of India (Marxist),198949,151871,76.30,30460,20.10,LDF,1,2016,20.1,76.3,8.500000000000002,4.700000000000003
+Kundara,123,GEN,Kollam,P.C.Vishnunadh,Indian National Congress,199981,155691,77.90,4523,2.90,UDF,1,2021,2.9,77.9,-17.200000000000003,1.6000000000000085
+Kunnamangalam,30,GEN,Kozhikode,Adv.P.T.A.Rahim,Independent,178089,150187,84.30,3269,2.20,IND,0,2011,2.2,84.3,0.0,0.0
+Kunnamangalam,30,GEN,Kozhikode,P.T.A. Rahim,Independent,209391,179193,85.60,11205,6.30,IND,0,2016,6.3,85.6,4.1,1.2999999999999972
+Kunnamangalam,30,GEN,Kozhikode,Adv. P. T. A Rahim,Independent,219151,192958,88.00,10276,5.30,IND,0,2021,5.3,88.0,-1.0,2.4000000000000057
+Kunnamkulam,62,GEN,Thrissur,Babu.M.Palissery,Communist Party Of India (MARXIST),174161,131344,75.40,481,0.40,LDF,1,2011,0.4,75.4,0.0,0.0
+Kunnamkulam,62,GEN,Thrissur,A C Moideen,Communist Party Of India (Marxist),191057,150272,78.70,7782,5.20,LDF,1,2016,5.2,78.7,4.8,3.299999999999997
+Kunnamkulam,62,GEN,Thrissur,A.C.Moideen,Communist Party Of India (Marxist),183869,154272,83.90,26631,17.30,LDF,1,2021,17.3,83.9,12.100000000000001,5.200000000000003
+Kunnathunad,84,SC,Ernakulam,V.P. Sajeendran,Indian National Congress,153097,127972,83.60,8732,6.80,UDF,1,2011,6.8,83.6,0.0,0.0
+Kunnathunad,84,SC,Ernakulam,V P  Sajeendran,Indian National Congress,172383,147138,85.40,2679,1.80,UDF,1,2016,1.8,85.4,-5.0,1.8000000000000114
+Kunnathunad,84,SC,Ernakulam,Adv. P.V.Sreenijin,Communist Party Of India (Marxist),177018,154359,87.20,2715,1.80,LDF,1,2021,1.8,87.2,0.0,1.7999999999999972
+Kunnathur,118,SC,Kollam,Kovoor Kunjumon,Revolutionary Socialist Party,194417,143918,74.00,12088,8.40,OTHER,0,2011,8.4,74.0,0.0,0.0
+Kunnathur,118,SC,Kollam,Kovoor Kunjumon,Independent,207296,158757,76.60,20529,12.90,IND,0,2016,12.9,76.6,4.5,2.5999999999999943
+Kunnathur,118,SC,Kollam,Kovoor Kunjumon,Independent,202165,160062,79.20,2790,1.70,IND,0,2021,1.7,79.2,-11.200000000000001,2.6000000000000085
+Kuthuparamba,14,GEN,Kannur,K.P.Mohanan S/o P R Kurup,Socialist Janta (DEMOCRATIC),160335,127929,79.80,3303,2.60,OTHER,1,2011,2.6,79.8,0.0,0.0
+Kuthuparamba,14,GEN,Kannur,K K Shailaja Teacher,Communist Party Of India (Marxist),180683,146323,81.00,12291,8.40,LDF,1,2016,8.4,81.0,5.800000000000001,1.2000000000000028
+Kuthuparamba,14,GEN,Kannur,K.P. Mohanan,Loktantrik Janta Dal,184586,155215,84.10,9541,6.10,OTHER,1,2021,6.1,84.1,-2.3000000000000007,3.0999999999999943
+Kuttanad,106,GEN,Alappuzha,Thomas Chandy,Nationalist Congress Party,150213,118110,78.60,7971,6.70,UDF,0,2011,6.7,78.6,0.0,0.0
+Kuttanad,106,GEN,Alappuzha,Thomas Chandy,Nationalist Congress Party,163744,129736,79.20,4891,3.80,UDF,0,2016,3.8,79.2,-2.9000000000000004,0.6000000000000085
+Kuttanad,106,GEN,Alappuzha,Thomas K Thomas,Nationalist Congress Party,163667,125113,76.40,5516,4.40,UDF,0,2021,4.4,76.4,0.6000000000000005,-2.799999999999997
+Kuttiadi,21,GEN,Kozhikode,K.K.Lathika,Communist Party Of India (MARXIST),162389,142453,87.70,6972,4.90,LDF,0,2011,4.9,87.7,0.0,0.0
+Kuttiadi,21,GEN,Kozhikode,Parakkal Abdulla,Indian Union Muslim League,184215,157435,85.50,1157,0.70,UDF,0,2016,0.7,85.5,-4.2,-2.200000000000003
+Kuttiadi,21,GEN,Kozhikode,K P Kunhammed Kutti Master,Communist Party Of India (Marxist),189843,169483,89.30,333,0.20,LDF,0,2021,0.2,89.3,-0.49999999999999994,3.799999999999997
+Malampuzha,55,GEN,Palakkad,V.S.Achuthanandan.,Communist Party Of India (MARXIST),180662,136316,75.50,23440,17.20,LDF,0,2011,17.2,75.5,0.0,0.0
+Malampuzha,55,GEN,Palakkad,V S Achuthanandan,Communist Party Of India (Marxist),202405,158786,78.40,27142,17.10,LDF,0,2016,17.1,78.4,-0.09999999999999787,2.9000000000000057
+Malampuzha,55,GEN,Palakkad,A. Prabhakaran,Communist Party Of India (Marxist),205694,162551,79.00,25734,15.80,LDF,0,2021,15.8,79.0,-1.3000000000000007,0.5999999999999943
+Malappuram,40,GEN,Malappuram,P. Ubaidulla,Muslim League Kerala State Committee,167739,122245,72.90,44508,36.40,UDF,1,2011,36.4,72.9,0.0,0.0
+Malappuram,40,GEN,Malappuram,P Ubaidulla,Indian Union Muslim League,193649,141007,72.80,35672,25.30,UDF,1,2016,25.3,72.8,-11.099999999999998,-0.10000000000000853
+Malappuram,40,GEN,Malappuram,P. Ubaidulla,Indian Union Muslim League,204136,160831,78.80,35208,21.90,UDF,1,2021,21.9,78.8,-3.400000000000002,6.0
+Manalur,64,GEN,Thrissur,P.A. Madhavan,Indian National Congress,189976,139491,73.40,481,0.30,UDF,0,2011,0.3,73.4,0.0,0.0
+Manalur,64,GEN,Thrissur,Murali Perunelly,Communist Party Of India (Marxist),211711,161890,76.50,19325,11.90,LDF,0,2016,11.9,76.5,11.6,3.0999999999999943
+Manalur,64,GEN,Thrissur,Murali,Communist Party Of India (Marxist),205549,166790,81.10,29876,17.90,LDF,0,2021,17.9,81.1,5.999999999999998,4.599999999999994
+Mananthavady,17,ST,Wayanad,P.K.Jayalakshmi,Indian National Congress,167097,124052,74.20,12734,10.30,UDF,0,2011,10.3,74.2,0.0,0.0
+Mananthavady,17,ST,Wayanad,O R Kelu,Communist Party Of India (Marxist),187377,144542,77.10,1307,0.90,LDF,0,2016,0.9,77.1,-9.4,2.8999999999999915
+Mananthavady,17,ST,Wayanad,O.R.Kelu,Communist Party Of India (Marxist),186656,151784,81.30,9282,6.10,LDF,0,2021,6.1,81.3,5.199999999999999,4.200000000000003
+Manjeri,37,GEN,Malappuram,Adv.M.Ummer,Muslim League Kerala State Committee,164144,116553,71.00,29079,24.90,UDF,1,2011,24.9,71.0,0.0,0.0
+Manjeri,37,GEN,Malappuram,Adv. M Ummer,Indian Union Muslim League,190113,138033,72.60,19616,14.20,UDF,1,2016,14.2,72.6,-10.7,1.5999999999999943
+Manjeri,37,GEN,Malappuram,Adv. U.A. Latheef,Indian Union Muslim League,197781,155790,78.80,14573,9.40,UDF,1,2021,9.4,78.8,-4.799999999999999,6.200000000000003
+Manjeshwar,1,GEN,Kasaragod,P B Abdul Razak,Muslim League Kerala State Committee,176817,132973,75.20,5828,4.40,UDF,0,2011,4.4,75.2,0.0,0.0
+Manjeshwar,1,GEN,Kasaragod,P B Abdul Razak,Indian Union Muslim League,208145,158238,76.00,89,0.10,UDF,0,2016,0.1,76.0,-4.300000000000001,0.7999999999999972
+Manjeshwar,1,GEN,Kasaragod,A K M Ashraf,Indian Union Muslim League,212108,172039,81.10,745,0.40,UDF,0,2021,0.4,81.1,0.30000000000000004,5.099999999999994
+Mankada,39,GEN,Malappuram,T.A.Ahmed Kabeer,Muslim League Kerala State Committee,164067,121247,73.90,23593,19.50,UDF,0,2011,19.5,73.9,0.0,0.0
+Mankada,39,GEN,Malappuram,T A Ahammed Kabeer,Indian Union Muslim League,194394,149620,77.00,1508,1.00,UDF,0,2016,1.0,77.0,-18.5,3.0999999999999943
+Mankada,39,GEN,Malappuram,Manjalamkuzhi Ali,Indian Union Muslim League,203235,167669,82.50,6246,3.70,UDF,0,2021,3.7,82.5,2.7,5.5
+Mannarkad,54,GEN,Palakkad,Advocate N. Samsudheen,Muslim League Kerala State Committee,166275,121195,72.90,8270,6.80,UDF,0,2011,6.8,72.9,0.0,0.0
+Mannarkad,54,GEN,Palakkad,Adv.N.Samsudheen,Indian Union Muslim League,189231,147571,78.00,12325,8.40,UDF,0,2016,8.4,78.0,1.6000000000000005,5.099999999999994
+Mannarkad,54,GEN,Palakkad,Advocate. N. Samsudheen,Indian Union Muslim League,190489,151342,79.40,5870,3.90,UDF,0,2021,3.9,79.4,-4.5,1.4000000000000057
+Mattannur,15,GEN,Kannur,E.P.Jayarajan,Communist Party Of India (MARXIST),160711,132947,82.70,30512,23.00,LDF,1,2011,23.0,82.7,0.0,0.0
+Mattannur,15,GEN,Kannur,E. P. Jayarajan,Communist Party Of India (Marxist),177911,147257,82.80,43381,29.50,LDF,1,2016,29.5,82.8,6.5,0.09999999999999432
+Mattannur,15,GEN,Kannur,K K Shailaja Teacher,Communist Party Of India (Marxist),181918,154338,84.80,60963,39.50,LDF,1,2021,39.5,84.8,10.0,2.0
+Mavelikara,109,SC,Alappuzha,R. Rajesh,Communist Party Of India (MARXIST),177797,133686,75.20,5149,3.90,LDF,1,2011,3.9,75.2,0.0,0.0
+Mavelikara,109,SC,Alappuzha,R.Rajesh,Communist Party Of India (Marxist),195581,149165,76.30,31542,21.10,LDF,1,2016,21.1,76.3,17.200000000000003,1.0999999999999943
+Mavelikara,109,SC,Alappuzha,M S Arun Kumar,Communist Party Of India (Marxist),196697,150171,76.30,24717,16.50,LDF,1,2021,16.5,76.3,-4.600000000000001,0.0
+Muvattupuzha,86,GEN,Ernakulam,Joseph Vazhackkan,Indian National Congress,154469,116261,75.30,5163,4.40,UDF,1,2011,4.4,75.3,0.0,0.0
+Muvattupuzha,86,GEN,Ernakulam,Eldho Abraham,Communist Party Of India,177766,141983,79.90,9375,6.60,LDF,1,2016,6.6,79.9,2.1999999999999993,4.6000000000000085
+Muvattupuzha,86,GEN,Ernakulam,Dr. Mathew Kuzhalnadan,Indian National Congress,179830,143927,80.00,6161,4.30,UDF,1,2021,4.3,80.0,-2.3,0.09999999999999432
+Nadapuram,22,GEN,Kozhikode,E.K.Vijayan,Communist Party Of India,179451,146430,81.60,7546,5.20,LDF,0,2011,5.2,81.6,0.0,0.0
+Nadapuram,22,GEN,Kozhikode,E. K. Vijayan,Communist Party Of India,201357,162483,80.70,4759,2.90,LDF,0,2016,2.9,80.7,-2.3000000000000003,-0.8999999999999915
+Nadapuram,22,GEN,Kozhikode,E. K. Vijayan,Communist Party Of India,203567,175187,86.10,4035,2.30,LDF,0,2021,2.3,86.1,-0.6000000000000001,5.3999999999999915
+Nattika,68,SC,Thrissur,Geetha Gopi,Communist Party Of India,179535,128582,71.60,16054,12.50,LDF,0,2011,12.5,71.6,0.0,0.0
+Nattika,68,SC,Thrissur,Geetha Gopi,Communist Party Of India,196680,149609,76.10,26777,17.90,LDF,0,2016,17.9,76.1,5.399999999999999,4.5
+Nattika,68,SC,Thrissur,C C Mukundhan,Communist Party Of India,197011,152724,77.50,28431,18.60,LDF,0,2021,18.6,77.5,0.7000000000000028,1.4000000000000057
+Nedumangad,130,GEN,Thiruvananthapuram,Palode Ravi,Indian National Congress,175795,124907,71.10,5030,4.00,UDF,1,2011,4.0,71.1,0.0,0.0
+Nedumangad,130,GEN,Thiruvananthapuram,C.Divakaran,Communist Party Of India,202910,150532,74.20,3621,2.40,LDF,1,2016,2.4,74.2,-1.6,3.1000000000000085
+Nedumangad,130,GEN,Thiruvananthapuram,Adv. G. R. Anil,Communist Party Of India,201703,152085,75.40,23309,15.30,LDF,1,2021,15.3,75.4,12.9,1.2000000000000028
+Nemom,135,GEN,Thiruvananthapuram,V.Sivankutty,Communist Party Of India (MARXIST),172493,116474,67.50,6415,5.50,LDF,0,2011,5.5,67.5,0.0,0.0
+Nemom,135,GEN,Thiruvananthapuram,O.Rajagopal,Bharatiya Janta Party,191532,141998,74.10,8671,6.10,OTHER,1,2016,6.1,74.1,0.5999999999999996,6.599999999999994
+Nemom,135,GEN,Thiruvananthapuram,V.Sivankutty,Communist Party Of India (Marxist),193199,145261,75.20,3949,2.70,LDF,1,2021,2.7,75.2,-3.3999999999999995,1.1000000000000085
+Nenmara,59,GEN,Palakkad,V. Chenthamarakshan,Communist Party Of India (MARXIST),172069,134074,77.90,8694,6.50,LDF,1,2011,6.5,77.9,0.0,0.0
+Nenmara,59,GEN,Palakkad,K. Babu,Communist Party Of India (Marxist),190164,153525,80.70,7408,4.80,LDF,0,2016,4.8,80.7,-1.7000000000000002,2.799999999999997
+Nenmara,59,GEN,Palakkad,K. Babu,Communist Party Of India (Marxist),184892,150465,81.40,28704,19.10,LDF,0,2021,19.1,81.4,14.3,0.7000000000000028
+Neyyattinkara,140,GEN,Thiruvananthapuram,R Selvaraj,Communist Party Of India (MARXIST),157851,111698,70.80,6702,6.00,LDF,1,2011,6.0,70.8,0.0,0.0
+Neyyattinkara,140,GEN,Thiruvananthapuram,K.Ansalan,Communist Party Of India (Marxist),177798,133952,75.30,9543,7.10,LDF,1,2016,7.1,75.3,1.0999999999999996,4.5
+Neyyattinkara,140,GEN,Thiruvananthapuram,K. Ansalan,Communist Party Of India (Marxist),182075,138384,76.00,14262,10.30,LDF,1,2021,10.3,76.0,3.200000000000001,0.7000000000000028
+Nilambur,35,GEN,Malappuram,Aryadan Mohammed,Indian National Congress,174945,136358,77.90,5598,4.10,UDF,0,2011,4.1,77.9,0.0,0.0
+Nilambur,35,GEN,Malappuram,P V Anvar,Independent,205668,161247,78.40,11504,7.10,IND,0,2016,7.1,78.4,3.0,0.5
+Nilambur,35,GEN,Malappuram,P.V. Anvar,Independent,208082,172698,83.00,2700,1.60,IND,0,2021,1.6,83.0,-5.5,4.599999999999994
+Ollur,66,GEN,Thrissur,M.P. Vincent,Indian National Congress,176875,131718,74.50,6247,4.70,UDF,1,2011,4.7,74.5,0.0,0.0
+Ollur,66,GEN,Thrissur,Adv. K. Rajan,Communist Party Of India,193094,149568,77.50,13248,8.90,LDF,1,2016,8.9,77.5,4.2,3.0
+Ollur,66,GEN,Thrissur,K Rajan,Communist Party Of India,191115,155344,81.30,21506,13.80,LDF,1,2021,13.8,81.3,4.9,3.799999999999997
+Ottapalam,52,GEN,Palakkad,M. Hamza,Communist Party Of India (MARXIST),175065,131434,75.10,13203,10.00,LDF,1,2011,10.0,75.1,0.0,0.0
+Ottapalam,52,GEN,Palakkad,P Unni,Communist Party Of India (Marxist),196700,149200,75.90,16088,10.80,LDF,1,2016,10.8,75.9,0.8000000000000007,0.8000000000000114
+Ottapalam,52,GEN,Palakkad,Adv. K. Premkumar,Communist Party Of India (Marxist),200302,160294,80.00,15152,9.50,LDF,1,2021,9.5,80.0,-1.3000000000000007,4.099999999999994
+Pala,93,GEN,Kottayam,K.M.Mani,Kerala Congress(M),169192,124619,73.70,5259,4.20,UDF,1,2011,4.2,73.7,0.0,0.0
+Pala,93,GEN,Kottayam,K M Mani,Kerala Congress(M),179829,138868,77.20,4703,3.40,UDF,1,2016,3.4,77.2,-0.8000000000000003,3.5
+Pala,93,GEN,Kottayam,Mani C Kappen,Independent,177694,137827,77.60,15378,11.20,IND,1,2021,11.2,77.6,7.799999999999999,0.3999999999999915
+Palakkad,56,GEN,Palakkad,Shafi Parambil,Indian National Congress,154391,112347,72.80,7403,6.60,UDF,1,2011,6.6,72.8,0.0,0.0
+Palakkad,56,GEN,Palakkad,Shafi  Parambil,Indian National Congress,178028,137085,77.00,17483,12.80,UDF,1,2016,12.8,77.0,6.200000000000001,4.200000000000003
+Palakkad,56,GEN,Palakkad,Shafi Parambil,Indian National Congress,179685,141576,78.80,3859,2.70,UDF,1,2021,2.7,78.8,-10.100000000000001,1.7999999999999972
+Parassala,137,GEN,Thiruvananthapuram,A.T. George,Indian National Congress,188442,135211,71.80,505,0.40,UDF,0,2011,0.4,71.8,0.0,0.0
+Parassala,137,GEN,Thiruvananthapuram,C.K.Hareendrakumar (C.K.HAREENDRAN),Communist Party Of India (Marxist),208815,157238,75.30,18566,11.80,LDF,0,2016,11.8,75.3,11.4,3.5
+Parassala,137,GEN,Thiruvananthapuram,C.K.Hareendran,Communist Party Of India (Marxist),214664,162460,75.70,25828,15.90,LDF,0,2021,15.9,75.7,4.1,0.4000000000000057
+Paravur,78,GEN,Ernakulam,Adv.V.D.Satheesan,Indian National Congress,171172,144124,84.20,11349,7.90,UDF,1,2011,7.9,84.2,0.0,0.0
+Paravur,78,GEN,Ernakulam,V D Satheesan,Indian National Congress,191015,159676,83.60,20634,12.90,UDF,1,2016,12.9,83.6,5.0,-0.6000000000000085
+Paravur,78,GEN,Ernakulam,V.D. Satheesan,Indian National Congress,188783,157481,83.40,21301,13.50,UDF,1,2021,13.5,83.4,0.5999999999999996,-0.19999999999998863
+Pathanapuram,120,GEN,Kollam,K.B Ganesh Kumar,Kerala Congress (B),172960,128367,74.20,20402,15.90,UDF,0,2011,15.9,74.2,0.0,0.0
+Pathanapuram,120,GEN,Kollam,K.B. Ganesh Kumar,Kerala Congress (B),189063,141604,74.90,24562,17.30,UDF,0,2016,17.3,74.9,1.4000000000000004,0.7000000000000028
+Pathanapuram,120,GEN,Kollam,K.B. Ganesh Kumar,Kerala Congress (B),180195,136562,75.80,14336,10.50,UDF,0,2021,10.5,75.8,-6.800000000000001,0.8999999999999915
+Pattambi,50,GEN,Palakkad,C.P.Mohammed,Indian National Congress,153714,117818,76.60,12475,10.60,UDF,1,2011,10.6,76.6,0.0,0.0
+Pattambi,50,GEN,Palakkad,Muhammed Muhassin,Communist Party Of India,179601,139684,77.80,7404,5.30,LDF,1,2016,5.3,77.8,-5.3,1.2000000000000028
+Pattambi,50,GEN,Palakkad,Muhammed Muhassin,Communist Party Of India,185002,151519,81.90,17974,11.90,LDF,1,2021,11.9,81.9,6.6000000000000005,4.1000000000000085
+Payyannur,6,GEN,Kannur,C.Krishnan,Communist Party Of India (MARXIST),158613,130666,82.40,32124,24.60,LDF,1,2011,24.6,82.4,0.0,0.0
+Payyannur,6,GEN,Kannur,C Krishnan,Communist Party Of India (Marxist),173799,142400,81.90,40263,28.30,LDF,1,2016,28.3,81.9,3.6999999999999993,-0.5
+Payyannur,6,GEN,Kannur,T  I Madhusoodanan,Communist Party Of India (Marxist),176090,149259,84.80,49780,33.40,LDF,1,2021,33.4,84.8,5.099999999999998,2.8999999999999915
+Peerumade,92,GEN,Idukki,E. S. Bijimol,Communist Party Of India,165380,115204,69.70,4777,4.10,LDF,0,2011,4.1,69.7,0.0,0.0
+Peerumade,92,GEN,Idukki,E S Bijimol,Communist Party Of India,175275,128320,73.20,314,0.20,LDF,0,2016,0.2,73.2,-3.8999999999999995,3.5
+Peerumade,92,GEN,Idukki,Vazhoor Soman,Communist Party Of India,166943,126890,76.00,1835,1.40,LDF,0,2021,1.4,76.0,1.2,2.799999999999997
+Perambra,24,GEN,Kozhikode,K. Kunhammad Master,Communist Party Of India (MARXIST),159699,135334,84.70,15269,11.30,LDF,0,2011,11.3,84.7,0.0,0.0
+Perambra,24,GEN,Kozhikode,T.P.Ramakrishnan,Communist Party Of India (Marxist),178762,152896,85.50,4101,2.70,LDF,0,2016,2.7,85.5,-8.600000000000001,0.7999999999999972
+Perambra,24,GEN,Kozhikode,T.P.  Ramakrishnan,Communist Party Of India (Marxist),188997,163279,86.40,22592,13.80,LDF,0,2021,13.8,86.4,11.100000000000001,0.9000000000000057
+Peravoor,16,GEN,Kannur,Adv.Sunny Joseph,Indian National Congress,145983,116813,80.00,3440,2.90,UDF,0,2011,2.9,80.0,0.0,0.0
+Peravoor,16,GEN,Kannur,Adv. Sunny Joseph,Indian National Congress,167590,136047,81.20,7989,5.90,UDF,0,2016,5.9,81.2,3.0000000000000004,1.2000000000000028
+Peravoor,16,GEN,Kannur,Adv. Sunny Joseph,Indian National Congress,170991,141734,82.90,3172,2.20,UDF,0,2021,2.2,82.9,-3.7,1.7000000000000028
+Perinthalmanna,38,GEN,Malappuram,Manjalamkuzhi Ali,Muslim League Kerala State Committee,165043,133735,81.00,9589,7.20,UDF,1,2011,7.2,81.0,0.0,0.0
+Perinthalmanna,38,GEN,Malappuram,Manjalamkuzhi Ali,Indian Union Muslim League,194908,150904,77.40,579,0.40,UDF,1,2016,0.4,77.4,-6.8,-3.5999999999999943
+Perinthalmanna,38,GEN,Malappuram,Najeeb Kanthapuram,Indian Union Muslim League,203783,164749,80.80,38,0.00,UDF,1,2021,0.0,80.8,-0.4,3.3999999999999915
+Perumbavoor,74,GEN,Ernakulam,Saju Paul,Communist Party Of India (MARXIST),154432,125739,81.40,3382,2.70,LDF,1,2011,2.7,81.4,0.0,0.0
+Perumbavoor,74,GEN,Ernakulam,Adv. Eldose P Kunnappilly,Indian National Congress,172897,144896,83.80,7088,4.90,UDF,1,2016,4.9,83.8,2.2,2.3999999999999915
+Perumbavoor,74,GEN,Ernakulam,Adv Eldose P Kunnapillil,Indian National Congress,174915,143468,82.00,2899,2.00,UDF,1,2021,2.0,82.0,-2.9000000000000004,-1.7999999999999972
+Piravom,85,GEN,Ernakulam,T. M. Jacob,Kerala Congress (Jacob),176352,139928,79.30,157,0.10,UDF,1,2011,0.1,79.3,0.0,0.0
+Piravom,85,GEN,Ernakulam,Anoop Jacob,Kerala Congress (Jacob),199652,160206,80.20,6195,3.90,UDF,1,2016,3.9,80.2,3.8,0.9000000000000057
+Piravom,85,GEN,Ernakulam,Anoop Jacob,Kerala Congress (Jacob),199144,156988,78.80,25364,16.20,UDF,1,2021,16.2,78.8,12.299999999999999,-1.4000000000000057
+Ponnani,48,GEN,Malappuram,P.Sreeramakrishnan,Communist Party Of India (MARXIST),158680,121158,76.40,4101,3.40,LDF,1,2011,3.4,76.4,0.0,0.0
+Ponnani,48,GEN,Malappuram,P. Sreeramakrishnan,Communist Party Of India (Marxist),190703,141159,74.00,15640,11.10,LDF,1,2016,11.1,74.0,7.699999999999999,-2.4000000000000057
+Ponnani,48,GEN,Malappuram,P Nandakumar,Communist Party Of India (Marxist),193772,144955,74.80,17043,11.80,LDF,1,2021,11.8,74.8,0.7000000000000011,0.7999999999999972
+Poonjar,101,GEN,Kottayam,"P C George, Plathottam",Kerala Congress(M),167928,117809,70.20,15704,13.30,UDF,0,2011,13.3,70.2,0.0,0.0
+Poonjar,101,GEN,Kottayam,P C George Plathottam,Independent,183357,145440,79.30,27821,19.10,IND,0,2016,19.1,79.3,5.800000000000001,9.099999999999994
+Poonjar,101,GEN,Kottayam,Adv. Sebastian Kulathunkal,Kerala Congress(M),178887,139549,78.00,16817,12.10,UDF,0,2021,12.1,78.0,-7.000000000000002,-1.2999999999999972
+Punalur,121,GEN,Kollam,Adv.K.Raju,Communist Party Of India,187071,133245,71.20,18005,13.50,LDF,1,2011,13.5,71.2,0.0,0.0
+Punalur,121,GEN,Kollam,Adv.K.Raju,Communist Party Of India,203912,143583,70.40,33582,23.40,LDF,1,2016,23.4,70.4,9.899999999999999,-0.7999999999999972
+Punalur,121,GEN,Kollam,P S Supal,Communist Party Of India,203732,145563,71.40,37057,25.50,LDF,1,2021,25.5,71.4,2.1000000000000014,1.0
+Puthukkad,71,GEN,Thrissur,Prof: C. Raveendranath,Communist Party Of India (MARXIST),176055,138251,78.50,26482,19.20,LDF,1,2011,19.2,78.5,0.0,0.0
+Puthukkad,71,GEN,Thrissur,Prof.C.Raveendranath,Communist Party Of India (Marxist),195008,157942,81.00,38478,24.40,LDF,1,2016,24.4,81.0,5.199999999999999,2.5
+Puthukkad,71,GEN,Thrissur,K.K. Ramachandran,Communist Party Of India (Marxist),191065,155214,81.20,27353,17.60,LDF,1,2021,17.6,81.2,-6.799999999999997,0.20000000000000284
+Puthuppally,98,GEN,Kottayam,Oommen Chandy,Indian National Congress,157222,117035,74.40,33255,28.40,UDF,1,2011,28.4,74.4,0.0,0.0
+Puthuppally,98,GEN,Kottayam,Oommen Chandy,Indian National Congress,172968,133404,77.10,27092,20.30,UDF,1,2016,20.3,77.1,-8.099999999999998,2.6999999999999886
+Puthuppally,98,GEN,Kottayam,Oommen Chandy,Indian National Congress,168957,131300,77.70,9044,6.90,UDF,1,2021,6.9,77.7,-13.4,0.6000000000000085
+Quilandy,23,GEN,Kozhikode,K.Dasan,Communist Party Of India (MARXIST),166654,136394,81.80,4139,3.00,LDF,1,2011,3.0,81.8,0.0,0.0
+Quilandy,23,GEN,Kozhikode,K.Dasan,Communist Party Of India (Marxist),187613,153014,81.60,13369,8.70,LDF,1,2016,8.7,81.6,5.699999999999999,-0.20000000000000284
+Quilandy,23,GEN,Kozhikode,Kanathil Jameela,Communist Party Of India (Marxist),194588,161592,83.00,8472,5.20,LDF,1,2021,5.2,83.0,-3.499999999999999,1.4000000000000057
+Ranni,112,GEN,Pathanamthitta,Raju Abrham,Communist Party Of India (MARXIST),175669,120361,68.50,6614,5.50,LDF,0,2011,5.5,68.5,0.0,0.0
+Ranni,112,GEN,Pathanamthitta,Raju Abraham,Communist Party Of India (Marxist),189610,133489,70.40,14596,10.90,LDF,0,2016,10.9,70.4,5.4,1.9000000000000057
+Ranni,112,GEN,Pathanamthitta,Adv. Pramod Narayan,Kerala Congress(M),191106,127346,66.60,1285,1.00,UDF,0,2021,1.0,66.6,-9.9,-3.8000000000000114
+Shornur,51,GEN,Palakkad,K.S.Saleekha,Communist Party Of India (MARXIST),163885,120260,73.40,13493,11.20,LDF,1,2011,11.2,73.4,0.0,0.0
+Shornur,51,GEN,Palakkad,P.K.Sasi,Communist Party Of India (Marxist),184226,140862,76.50,24547,17.40,LDF,1,2016,17.4,76.5,6.199999999999999,3.0999999999999943
+Shornur,51,GEN,Palakkad,P. Mammikutty,Communist Party Of India (Marxist),187255,151233,80.80,36674,24.20,LDF,1,2021,24.2,80.8,6.800000000000001,4.299999999999997
+Sulthanbathery,18,ST,Wayanad,I.C Balakrishnan,Indian National Congress,198645,145512,73.30,7583,5.20,UDF,0,2011,5.2,73.3,0.0,0.0
+Sulthanbathery,18,ST,Wayanad,I C Balakrishnan,Indian National Congress,217661,170743,78.40,11198,6.60,UDF,0,2016,6.6,78.4,1.3999999999999995,5.1000000000000085
+Sulthanbathery,18,ST,Wayanad,I.C Balakrishnan,Indian National Congress,213280,166272,78.00,11822,7.10,UDF,0,2021,7.1,78.0,0.5,-0.4000000000000057
+Taliparamba,8,GEN,Kannur,James Mathew,Communist Party Of India (MARXIST),174788,144363,82.60,27861,19.30,LDF,1,2011,19.3,82.6,0.0,0.0
+Taliparamba,8,GEN,Kannur,James Mathew,Communist Party Of India (Marxist),195688,159113,81.30,40617,25.50,LDF,1,2016,25.5,81.3,6.199999999999999,-1.2999999999999972
+Taliparamba,8,GEN,Kannur,M V Govindan Master,Communist Party Of India (Marxist),202287,177323,87.70,22689,12.80,LDF,1,2021,12.8,87.7,-12.7,6.400000000000006
+Tanur,44,GEN,Malappuram,Abdurahiman Randathani,Muslim League Kerala State Committee,138095,104106,75.40,9433,9.10,UDF,1,2011,9.1,75.4,0.0,0.0
+Tanur,44,GEN,Malappuram,V Abdurahiman,National Secular Conference,176025,140269,79.70,4918,3.50,OTHER,1,2016,3.5,79.7,-5.6,4.299999999999997
+Tanur,44,GEN,Malappuram,V.Abdurahiman,National Secular Conference,181753,152234,83.80,985,0.60,OTHER,1,2021,0.6,83.8,-2.9,4.099999999999994
+Tarur,57,SC,Palakkad,A. K. Balan,Communist Party Of India (MARXIST),149389,112288,75.20,25756,22.90,LDF,0,2011,22.9,75.2,0.0,0.0
+Tarur,57,SC,Palakkad,A.K.Balan,Communist Party Of India (Marxist),163539,127182,77.80,23068,18.10,LDF,0,2016,18.1,77.8,-4.799999999999997,2.5999999999999943
+Tarur,57,SC,Palakkad,P.P.Sumod,Communist Party Of India (Marxist),164354,130407,79.30,24531,18.80,LDF,0,2021,18.8,79.3,0.6999999999999993,1.5
+Thalassery,13,GEN,Kannur,Kodiyeri Balakrishnan,Communist Party Of India (MARXIST),149689,117763,78.70,26509,22.50,LDF,1,2011,22.5,78.7,0.0,0.0
+Thalassery,13,GEN,Kannur,Adv. A N Shamseer,Communist Party Of India (Marxist),166342,132152,79.40,34117,25.80,LDF,1,2016,25.8,79.4,3.3000000000000007,0.7000000000000028
+Thalassery,13,GEN,Kannur,Adv. A. N. Shamseer,Communist Party Of India (Marxist),168406,130676,77.60,36801,28.20,LDF,1,2021,28.2,77.6,2.3999999999999986,-1.8000000000000114
+Thavanur,47,GEN,Malappuram,Dr.K.T. Jaleel,Independent,156317,122297,78.20,6854,5.60,IND,0,2011,5.6,78.2,0.0,0.0
+Thavanur,47,GEN,Malappuram,Dr. K.T. Jaleel,Independent,184719,141652,76.70,17064,12.00,IND,0,2016,12.0,76.7,6.4,-1.5
+Thavanur,47,GEN,Malappuram,Dr.K.T.Jaleel,Independent,189489,150948,79.70,2564,1.70,IND,0,2021,1.7,79.7,-10.3,3.0
+Thiruvalla,111,GEN,Pathanamthitta,Adv Mathew T Thomas,Janata Dal (Secular),193874,126642,65.30,10767,8.50,LDF,1,2011,8.5,65.3,0.0,0.0
+Thiruvalla,111,GEN,Pathanamthitta,Adv.Mathew T Thomas,Janata Dal (Secular),207825,144063,69.30,8262,5.70,LDF,1,2016,5.7,69.3,-2.8,4.0
+Thiruvalla,111,GEN,Pathanamthitta,Adv. Mathew T Thomas,Janata Dal (Secular),205473,138936,67.60,11421,8.20,LDF,1,2021,8.2,67.6,2.499999999999999,-1.7000000000000028
+Thiruvambady,32,GEN,Kozhikode,C Moyinkutty,Muslim League Kerala State Committee,145763,115754,79.40,3833,3.30,UDF,0,2011,3.3,79.4,0.0,0.0
+Thiruvambady,32,GEN,Kozhikode,George M. Thomas,Communist Party Of India (Marxist),167999,134910,80.30,3008,2.20,LDF,0,2016,2.2,80.3,-1.0999999999999996,0.8999999999999915
+Thiruvambady,32,GEN,Kozhikode,Linto Joseph,Communist Party Of India (Marxist),170541,142590,83.60,4643,3.30,LDF,0,2021,3.3,83.6,1.0999999999999996,3.299999999999997
+Thiruvananthapuram,134,GEN,Thiruvananthapuram,Adv.V.S.Sivakumar,Indian National Congress,177442,107092,60.40,5352,5.00,UDF,1,2011,5.0,60.4,0.0,0.0
+Thiruvananthapuram,134,GEN,Thiruvananthapuram,V.S. Sivakumar,Indian National Congress,192714,124777,64.70,10905,8.70,UDF,1,2016,8.7,64.7,3.6999999999999993,4.300000000000004
+Thiruvananthapuram,134,GEN,Thiruvananthapuram,Adv.Antony Raju,Janadhipathiya Kerala Congress,192527,127182,66.10,7089,5.60,UDF,1,2021,5.6,66.1,-3.0999999999999996,1.3999999999999915
+Thodupuzha,90,GEN,Idukki,P.J.Joseph,Kerala Congress(M),177529,127738,72.00,22868,17.90,UDF,1,2011,17.9,72.0,0.0,0.0
+Thodupuzha,90,GEN,Idukki,P.J. Joseph,Kerala Congress(M),195762,140355,71.70,45587,32.50,UDF,1,2016,32.5,71.7,14.600000000000001,-0.29999999999999716
+Thodupuzha,90,GEN,Idukki,P J Joseph,Kerala Congress,184005,138133,75.10,20259,14.70,UDF,1,2021,14.7,75.1,-17.8,3.3999999999999915
+Thrikkakara,83,GEN,Ernakulam,Benny Behanan,Indian National Congress,159877,117853,73.70,22406,19.00,UDF,1,2011,19.0,73.7,0.0,0.0
+Thrikkakara,83,GEN,Ernakulam,Adv.P T Thomas,Indian National Congress,181025,134029,74.00,11996,9.00,UDF,1,2016,9.0,74.0,-10.0,0.29999999999999716
+Thrikkakara,83,GEN,Ernakulam,Adv.P.T.Thomas,Indian National Congress,180733,135875,75.20,14329,10.50,UDF,1,2021,10.5,75.2,1.5,1.2000000000000028
+Thripunithura,81,GEN,Ernakulam,K.Babu,Indian National Congress,171624,130979,76.30,15778,12.00,UDF,1,2011,12.0,76.3,0.0,0.0
+Thripunithura,81,GEN,Ernakulam,Adv. M Swaraj,Communist Party Of India (Marxist),198003,153657,77.60,4467,2.90,LDF,1,2016,2.9,77.6,-9.1,1.2999999999999972
+Thripunithura,81,GEN,Ernakulam,K. Babu,Indian National Congress,196609,155208,78.90,992,0.60,UDF,1,2021,0.6,78.9,-2.3,1.3000000000000114
+Thrissur,67,GEN,Thrissur,Adv.Therambil Ramakrishnan,Indian National Congress,161896,112794,69.70,16169,14.30,UDF,1,2011,14.3,69.7,0.0,0.0
+Thrissur,67,GEN,Thrissur,V S Sunilkumar,Communist Party Of India,172138,126063,73.20,6987,5.50,LDF,1,2016,5.5,73.2,-8.8,3.5
+Thrissur,67,GEN,Thrissur,P Balachandran,Communist Party Of India,169095,128514,76.00,946,0.70,LDF,1,2021,0.7,76.0,-4.8,2.799999999999997
+Thrithala,49,GEN,Palakkad,Adv.V.T. Balram,Indian National Congress,155638,122120,78.50,3197,2.60,UDF,0,2011,2.6,78.5,0.0,0.0
+Thrithala,49,GEN,Palakkad,V.T. Balram,Indian National Congress,178471,140472,78.70,10547,7.50,UDF,0,2016,7.5,78.7,4.9,0.20000000000000284
+Thrithala,49,GEN,Palakkad,M. B Rajesh,Communist Party Of India (Marxist),183566,151884,82.70,3016,2.00,LDF,0,2021,2.0,82.7,-5.5,4.0
+Tirur,45,GEN,Malappuram,C Mammootty,Muslim League Kerala State Committee,166314,126353,76.00,23566,18.70,UDF,1,2011,18.7,76.0,0.0,0.0
+Tirur,45,GEN,Malappuram,C. Mammutty,Indian Union Muslim League,205232,156062,76.00,7061,4.50,UDF,1,2016,4.5,76.0,-14.2,0.0
+Tirur,45,GEN,Malappuram,Kurukkoli Moideen,Indian Union Muslim League,213715,170325,79.70,7214,4.20,UDF,1,2021,4.2,79.7,-0.2999999999999998,3.700000000000003
+Tirurangadi,43,GEN,Malappuram,P.K.Abdu Rabb,Muslim League Kerala State Committee,152896,100323,65.60,30208,30.10,UDF,0,2011,30.1,65.6,0.0,0.0
+Tirurangadi,43,GEN,Malappuram,P.K Abdu Rabb,Indian Union Muslim League,182756,134616,73.70,6043,4.50,UDF,0,2016,4.5,73.7,-25.6,8.100000000000009
+Tirurangadi,43,GEN,Malappuram,K P A Majeed,Indian Union Muslim League,189097,147050,77.80,9578,6.50,UDF,0,2021,6.5,77.8,2.0,4.099999999999994
+Trikaripur,5,GEN,Kasaragod,K Kunhiraman,Communist Party Of India (MARXIST),169761,135988,80.10,8765,6.40,LDF,0,2011,6.4,80.1,0.0,0.0
+Trikaripur,5,GEN,Kasaragod,M.Rajagopalan,Communist Party Of India (Marxist),189246,154897,81.80,16959,10.90,LDF,0,2016,10.9,81.8,4.5,1.7000000000000028
+Trikaripur,5,GEN,Kasaragod,M Rajagopalan,Communist Party Of India (Marxist),194025,159850,82.40,26137,16.40,LDF,0,2021,16.4,82.4,5.499999999999998,0.6000000000000085
+Udma,3,GEN,Kasaragod,K.Kunhiraman,Communist Party Of India (MARXIST),173529,128626,74.10,11380,8.80,LDF,0,2011,8.8,74.1,0.0,0.0
+Udma,3,GEN,Kasaragod,K Kunhiraman,Communist Party Of India (Marxist),199829,160465,80.30,3832,2.40,LDF,0,2016,2.4,80.3,-6.4,6.200000000000003
+Udma,3,GEN,Kasaragod,C H Kunhambu,Communist Party Of India (Marxist),203810,164907,80.90,13322,8.10,LDF,0,2021,8.1,80.9,5.699999999999999,0.6000000000000085
+Udumbanchola,89,GEN,Idukki,K.K.Jayachandran,Communist Party Of India (MARXIST),153563,110563,72.00,9833,8.90,LDF,0,2011,8.9,72.0,0.0,0.0
+Udumbanchola,89,GEN,Idukki,M.M. Mani,Communist Party Of India (Marxist),166519,125416,75.30,1109,0.90,LDF,0,2016,0.9,75.3,-8.0,3.299999999999997
+Udumbanchola,89,GEN,Idukki,M. M. Mani,Communist Party Of India (Marxist),161179,124532,77.30,38305,30.80,LDF,0,2021,30.8,77.3,29.900000000000002,2.0
+Vadakara,20,GEN,Kozhikode,C.K.Nanu,Janata Dal (Secular),141576,114267,80.70,847,0.70,LDF,1,2011,0.7,80.7,0.0,0.0
+Vadakara,20,GEN,Kozhikode,C.K.Nanu,Janata Dal (Secular),158509,129066,81.40,9511,7.40,LDF,1,2016,7.4,81.4,6.7,0.7000000000000028
+Vadakara,20,GEN,Kozhikode,K.K.Rema,Revolutionary Marxist Party Of India,158921,136320,85.80,7491,5.50,OTHER,1,2021,5.5,85.8,-1.9000000000000004,4.3999999999999915
+Vaikom,95,SC,Kottayam,K. Ajith,Communist Party Of India,153672,121265,78.90,10568,8.70,LDF,1,2011,8.7,78.9,0.0,0.0
+Vaikom,95,SC,Kottayam,C K Asha,Communist Party Of India,162057,131248,81.00,24584,18.70,LDF,1,2016,18.7,81.0,10.0,2.0999999999999943
+Vaikom,95,SC,Kottayam,C.K Asha,Communist Party Of India,161075,126906,78.80,29122,22.90,LDF,1,2021,22.9,78.8,4.199999999999999,-2.200000000000003
+Vallikkunnu,42,GEN,Malappuram,Adv.K.N.A.Khader,Muslim League Kerala State Committee,156309,113304,72.50,18122,16.00,UDF,1,2011,16.0,72.5,0.0,0.0
+Vallikkunnu,42,GEN,Malappuram,Abdul Hameed Master,Indian Union Muslim League,183444,136732,74.50,12610,9.20,UDF,1,2016,9.2,74.5,-6.800000000000001,2.0
+Vallikkunnu,42,GEN,Malappuram,Abdul Hameed Master,Indian Union Muslim League,188584,150264,79.70,14116,9.40,UDF,1,2021,9.4,79.7,0.20000000000000107,5.200000000000003
+Vamanapuram,131,GEN,Thiruvananthapuram,Koliakode.N. Krishnan Nair,Communist Party Of India (MARXIST),174411,123376,70.70,2236,1.80,LDF,0,2011,1.8,70.7,0.0,0.0
+Vamanapuram,131,GEN,Thiruvananthapuram,Adv. D.K.Murali,Communist Party Of India (Marxist),196344,140646,71.60,9596,6.80,LDF,0,2016,6.8,71.6,5.0,0.8999999999999915
+Vamanapuram,131,GEN,Thiruvananthapuram,Adv. D. K. Murali,Communist Party Of India (Marxist),196901,145809,74.10,10242,7.00,LDF,0,2021,7.0,74.1,0.20000000000000018,2.5
+Varkala,127,GEN,Thiruvananthapuram,Varkala Kahar,Indian National Congress,151930,110227,72.60,10710,9.70,UDF,1,2011,9.7,72.6,0.0,0.0
+Varkala,127,GEN,Thiruvananthapuram,Adv.V.Joy,Communist Party Of India (Marxist),178706,127549,71.40,2386,1.90,LDF,1,2016,1.9,71.4,-7.799999999999999,-1.1999999999999886
+Varkala,127,GEN,Thiruvananthapuram,Adv. V Joy,Communist Party Of India (Marxist),184450,134414,72.90,17821,13.30,LDF,1,2021,13.3,72.9,11.4,1.5
+Vattiyoorkavu,133,GEN,Thiruvananthapuram,K.Muralidharan,Indian National Congress,175398,112637,64.20,16167,14.40,UDF,1,2011,14.4,64.2,0.0,0.0
+Vattiyoorkavu,133,GEN,Thiruvananthapuram,K Muraleedharan,Indian National Congress,194344,136291,70.10,7622,5.60,UDF,1,2016,5.6,70.1,-8.8,5.8999999999999915
+Vattiyoorkavu,133,GEN,Thiruvananthapuram,Adv.V.K.Prasanth,Communist Party Of India (Marxist),195974,136782,69.80,21515,15.70,LDF,1,2021,15.7,69.8,10.1,-0.29999999999999716
+Vengara,41,GEN,Malappuram,P.K.Kunhalikutty,Muslim League Kerala State Committee,144317,99530,69.00,38237,38.40,UDF,0,2011,38.4,69.0,0.0,0.0
+Vengara,41,GEN,Malappuram,P.K. Kunhalikkutty,Indian Union Muslim League,169616,119745,70.60,38057,31.80,UDF,0,2016,31.8,70.6,-6.599999999999998,1.5999999999999943
+Vengara,41,GEN,Malappuram,P.K Kunjhalikutty,Indian Union Muslim League,176389,130764,74.10,30596,23.40,UDF,0,2021,23.4,74.1,-8.400000000000002,3.5
+Vypen,79,GEN,Ernakulam,S.Sarma,Communist Party Of India (MARXIST),152029,120726,79.40,5242,4.30,LDF,1,2011,4.3,79.4,0.0,0.0
+Vypen,79,GEN,Ernakulam,S Sarma,Communist Party Of India (Marxist),164055,130259,79.40,19353,14.90,LDF,1,2016,14.9,79.4,10.600000000000001,0.0
+Vypen,79,GEN,Ernakulam,K.N. Unnikrishnan,Communist Party Of India (Marxist),165552,130071,78.60,8201,6.30,LDF,1,2021,6.3,78.6,-8.600000000000001,-0.8000000000000114
+Wadakkanchery,65,GEN,Thrissur,C.N.Balakrishnan,Indian National Congress,178019,139184,78.20,6685,4.80,UDF,1,2011,4.8,78.2,0.0,0.0
+Wadakkanchery,65,GEN,Thrissur,Anil Akkara,Indian National Congress,197225,158812,80.50,43,0.00,UDF,1,2016,0.0,80.5,-4.8,2.299999999999997
+Wadakkanchery,65,GEN,Thrissur,Xavier Chittilappilly,Communist Party Of India (Marxist),200294,169019,84.40,15168,9.00,LDF,1,2021,9.0,84.4,9.0,3.9000000000000057
+Wandoor,36,SC,Malappuram,A.P.Anilkumar,Indian National Congress,180715,132610,73.40,28919,21.80,UDF,0,2011,21.8,73.4,0.0,0.0
+Wandoor,36,SC,Malappuram,A.P. Anil Kumar,Indian National Congress,209876,155032,73.90,23864,15.40,UDF,0,2016,15.4,73.9,-6.4,0.5
+Wandoor,36,SC,Malappuram,A P Anilkumar,Indian National Congress,214741,169267,78.80,15563,9.20,UDF,0,2021,9.2,78.8,-6.200000000000001,4.8999999999999915

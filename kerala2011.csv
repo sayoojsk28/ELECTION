@@ -1,0 +1,141 @@
+AC_Name,AC_No,Type,District,Winning_Candidate,Party,Total_Electors,Total_Votes,Poll%,Margin,Margin%,winner_alliance,urban_rural
+Adoor,115,SC,Pathanamthitta,Chittayam Gopakumar,Communist Party Of India,194044,135057,69.60%,607,0.40%,LDF,Rural
+Alappuzha,104,GEN,Alappuzha,Dr.T.M.Thomas Isaac,Communist Party Of India (MARXIST),173942,141243,81.20%,16342,11.60%,LDF,Urban
+Alathur,60,GEN,Palakkad,M.Chandran,Communist Party Of India (MARXIST),152827,116045,75.90%,24741,21.30%,LDF,Rural
+Aluva,76,GEN,Ernakulam,Anwar Sadath,Indian National Congress,158919,127870,80.50%,13214,10.30%,UDF,Urban
+Ambalapuzha,105,GEN,Alappuzha,G.Sudhakaran,Communist Party Of India (MARXIST),146890,116966,79.60%,16580,14.20%,LDF,Rural
+Angamaly,75,GEN,Ernakulam,Advocate Jose Thettayil,Janata Dal (Secular),152370,124086,81.40%,7170,5.80%,LDF,Urban
+Aranmula,113,GEN,Pathanamthitta,Adv.K.Sivadasan Nair,Indian National Congress,207256,135975,65.60%,6511,4.80%,UDF,Rural
+Aroor,102,GEN,Alappuzha,Adv.Am.Ariff,Communist Party Of India (MARXIST),174130,146676,84.20%,16852,11.50%,LDF,Urban
+Aruvikkara,136,GEN,Thiruvananthapuram,G. Karthikeyen,Indian National Congress,165638,116418,70.30%,10674,9.20%,UDF,Urban
+Attingal,128,SC,Thiruvananthapuram,Advocate. B. Satyan,Communist Party Of India (MARXIST),171684,114638,66.80%,30065,26.20%,LDF,Urban
+Azhikode,10,GEN,Kannur,K.M.Shaji,Muslim League Kerala State Committee,147782,121832,82.40%,493,0.40%,UDF,Urban
+Balusseri,25,SC,Kozhikode,Purushan Kadalundi,Communist Party Of India (MARXIST),185134,151004,81.60%,8882,5.90%,LDF,Rural
+Beypore,29,GEN,Kozhikode,Elamaram Kareem,Communist Party Of India (MARXIST),164045,129390,78.90%,5316,4.10%,LDF,Urban
+Chadayamangalam,122,GEN,Kollam,Mullakkara Ratnakaran,Communist Party Of India,177610,127429,71.70%,23624,18.50%,LDF,Rural
+Chalakkudy,72,GEN,Thrissur,Devassy.B.D.,Communist Party Of India (MARXIST),172679,132037,76.50%,2549,1.90%,LDF,Urban
+Changanassery,99,GEN,Kottayam,C.F Thomas,Kerala Congress(M),149193,108257,72.60%,2554,2.40%,UDF,Urban
+Chathannur,126,GEN,Kollam,G.S.Jayalal,Communist Party Of India,160775,114298,71.10%,12589,11.00%,LDF,Urban
+Chavara,117,GEN,Kollam,Shibu Baby John,Kerala Revolutionary Socialist Party(Baby John),159664,127068,79.60%,6061,4.80%,OTHER,Urban
+Chelakkara,61,SC,Thrissur,K.Radhakrishnan,Communist Party Of India (MARXIST),173746,132942,76.50%,24676,18.60%,LDF,Rural
+Chengannur,110,GEN,Alappuzha,P.C.Vishnunath,Indian National Congress,176873,125345,70.90%,12500,10.00%,UDF,Urban
+Cherthala,103,GEN,Alappuzha,P.Thilothaman,Communist Party Of India,190806,162283,85.10%,18315,11.30%,LDF,Urban
+Chirayinkeezhu,129,SC,Thiruvananthapuram,V.Sasi,Communist Party Of India,169988,112603,66.20%,12225,10.90%,LDF,Rural
+Chittur,58,GEN,Palakkad,K.Achuthan,Indian National Congress,167800,136199,81.20%,12330,9.10%,UDF,Rural
+Devikulam,88,SC,Idukki,S. Rajendran,Communist Party Of India (MARXIST),147855,107059,72.40%,4078,3.80%,LDF,Rural
+Dharmadam,12,GEN,Kannur,K.K. Narayanan,Communist Party Of India (MARXIST),163674,136177,83.20%,15162,11.10%,LDF,Urban
+Elathur,26,GEN,Kozhikode,A.K. Saseendran,Nationalist Congress Party,162835,133906,82.20%,14654,10.90%,UDF,Urban
+Eranad,34,GEN,Malappuram,P.K.Basheer,Muslim League Kerala State Committee,141833,114435,80.70%,11246,9.80%,UDF,Rural
+Eranakulam,82,GEN,Ernakulam,Hibi Eden,Indian National Congress,135675,97297,71.70%,32437,33.30%,UDF,Urban
+Eravipuram,125,GEN,Kollam,A.A. Azeez,Revolutionary Socialist Party,153565,104645,68.10%,8012,7.70%,OTHER,Urban
+Ettumanoor,96,GEN,Kottayam,Adv. K. Suresh Kurup,Communist Party Of India (MARXIST),150807,118257,78.40%,1801,1.50%,LDF,Urban
+Guruvayoor,63,GEN,Thrissur,K.V.Abdul Khader,Communist Party Of India (MARXIST),178144,128276,72.00%,9968,7.80%,LDF,Urban
+Haripad,107,GEN,Alappuzha,Ramesh Chennithala,Indian National Congress,171834,134680,78.40%,5520,4.10%,UDF,Urban
+Idukki,91,GEN,Idukki,"Roshy Augustine,",Kerala Congress(M),169984,119773,70.50%,15806,13.20%,UDF,Rural
+Irikkur,9,GEN,Kannur,K. C. Joseph,Indian National Congress,169262,130703,77.20%,11757,9.00%,UDF,Rural
+Irinjalakkuda,70,GEN,Thrissur,Adv.Thomas Unniyadan,Kerala Congress(M),174216,132379,76.00%,12404,9.40%,UDF,Urban
+Kaduthuruthy,94,GEN,Kottayam,Adv.Mons Joseph,Kerala Congress(M),171486,122026,71.20%,23057,18.90%,UDF,Rural
+Kaipamangalam,69,GEN,Thrissur,Adv.V S Sunilkumar,Communist Party Of India,151356,117110,77.40%,13570,11.60%,LDF,Rural
+Kalamassery,77,GEN,Ernakulam,V. K. Ebrahim Kunju,Muslim League Kerala State Committee,165105,131676,79.80%,7789,5.90%,UDF,Urban
+Kalliasseri,7,GEN,Kannur,T.V. Rajesh,Communist Party Of India (MARXIST),157384,124854,79.30%,29946,24.00%,LDF,Rural
+Kalpetta,19,GEN,Wayanad,M.V Sreyamskumar,Socialist Janta (DEMOCRATIC),170245,126584,74.40%,18169,14.40%,OTHER,Rural
+Kanhangad,4,GEN,Kasaragod,E.Chandrashekharan,Communist Party Of India,178186,139841,78.50%,12178,8.70%,LDF,Urban
+Kanjirappally,100,GEN,Kottayam,Dr. N.Jayaraj,Kerala Congress(M),161648,113141,70.00%,12206,10.80%,UDF,Rural
+Kannur,11,GEN,Kannur,A.P Abdullakutty,Indian National Congress,143828,113360,78.80%,6443,5.70%,UDF,Urban
+Karunagappally,116,GEN,Kollam,C. Divakaran,Communist Party Of India,182552,137807,75.50%,14522,10.50%,LDF,Urban
+Kasaragod,2,GEN,Kasaragod,N.A.Nellikkunnu,Muslim League Kerala State Committee,159289,117031,73.50%,9738,8.30%,UDF,Urban
+Kattakkada,138,GEN,Thiruvananthapuram,N Sakthan,Indian National Congress,166306,117347,70.60%,12916,11.00%,UDF,Rural
+Kayamkulam,108,GEN,Alappuzha,C.K.Sadasivan,Communist Party Of India (MARXIST),182036,139626,76.70%,1315,0.90%,LDF,Urban
+Kazhakkoottam,132,GEN,Thiruvananthapuram,Adv. M. A. Vaheed,Indian National Congress,163199,109498,67.10%,2196,2.00%,UDF,Urban
+Kochi,80,GEN,Ernakulam,Dominic Presentation,Indian National Congress,157727,105592,66.90%,16503,15.60%,UDF,Urban
+Kodungallur,73,GEN,Thrissur,T.N.Prathapan,Indian National Congress,169056,128714,76.10%,9432,7.30%,UDF,Urban
+Koduvally,31,GEN,Kozhikode,V.M.Ummer Master,Muslim League Kerala State Committee,142384,113824,79.90%,16552,14.50%,UDF,Rural
+Kollam,124,GEN,Kollam,P.K.Gurudasan,Communist Party Of India (MARXIST),160475,114018,71.10%,8540,7.50%,LDF,Urban
+Kondotty,33,GEN,Malappuram,K Muhammedunni Haji,Muslim League Kerala State Committee,158057,119675,75.70%,28149,23.50%,UDF,Rural
+Kongad,53,SC,Palakkad,K.V.Vijayadas,Communist Party Of India (MARXIST),155792,113483,72.80%,3565,3.10%,LDF,Rural
+Konni,114,GEN,Pathanamthitta,Adv. Adoor Prakash,Indian National Congress,182423,131053,71.80%,7774,5.90%,UDF,Rural
+Kothamangalam,87,GEN,Ernakulam,Shev.T.U.Kuruvilla,Kerala Congress(M),144251,107437,74.50%,12222,11.40%,UDF,Urban
+Kottakkal,46,GEN,Malappuram,Abdussamad Samadani,Muslim League Kerala State Committee,167498,118343,70.70%,35902,30.30%,UDF,Urban
+Kottarakkara,119,GEN,Kollam,Adv:p.Aisha Potty,Communist Party Of India (MARXIST),184917,137437,74.30%,20592,15.00%,LDF,Urban
+Kottayam,97,GEN,Kottayam,Thiruvanchoor Radhakrishnan,Indian National Congress,148225,114901,77.50%,711,0.60%,UDF,Urban
+Kovalam,139,GEN,Thiruvananthapuram,Jameela Prakasam,Janata Dal (Secular),183615,125008,68.10%,7205,5.80%,LDF,Urban
+Kozhikode North,27,GEN,Kozhikode,A. Pradeep Kumar,Communist Party Of India (MARXIST),150415,116300,77.30%,8998,7.70%,LDF,Urban
+Kozhikode South,28,GEN,Kozhikode,Dr. M.K. Muneer,Muslim League Kerala State Committee,132780,103671,78.10%,1376,1.30%,UDF,Urban
+Kundara,123,GEN,Kollam,M.A. Baby,Communist Party Of India (MARXIST),178766,127924,71.60%,14793,11.60%,LDF,Urban
+Kunnamangalam,30,GEN,Kozhikode,Adv.P.T.A.Rahim,Independent,178089,150187,84.30%,3269,2.20%,IND,Rural
+Kunnamkulam,62,GEN,Thrissur,Babu.M.Palissery,Communist Party Of India (MARXIST),174161,131344,75.40%,481,0.40%,LDF,Urban
+Kunnathunad,84,SC,Ernakulam,V.P. Sajeendran,Indian National Congress,153097,127972,83.60%,8732,6.80%,UDF,Urban
+Kunnathur,118,SC,Kollam,Kovoor Kunjumon,Revolutionary Socialist Party,194417,143918,74.00%,12088,8.40%,OTHER,Rural
+Kuthuparamba,14,GEN,Kannur,K.P.Mohanan S/o P R Kurup,Socialist Janta (DEMOCRATIC),160335,127929,79.80%,3303,2.60%,OTHER,Urban
+Kuttanad,106,GEN,Alappuzha,Thomas Chandy,Nationalist Congress Party,150213,118110,78.60%,7971,6.70%,UDF,Rural
+Kuttiadi,21,GEN,Kozhikode,K.K.Lathika,Communist Party Of India (MARXIST),162389,142453,87.70%,6972,4.90%,LDF,Rural
+Malampuzha,55,GEN,Palakkad,V.S.Achuthanandan.,Communist Party Of India (MARXIST),180662,136316,75.50%,23440,17.20%,LDF,Rural
+Malappuram,40,GEN,Malappuram,P. Ubaidulla,Muslim League Kerala State Committee,167739,122245,72.90%,44508,36.40%,UDF,Urban
+Manalur,64,GEN,Thrissur,P.A. Madhavan,Indian National Congress,189976,139491,73.40%,481,0.30%,UDF,Rural
+Mananthavady,17,ST,Wayanad,P.K.Jayalakshmi,Indian National Congress,167097,124052,74.20%,12734,10.30%,UDF,Rural
+Manjeri,37,GEN,Malappuram,Adv.M.Ummer,Muslim League Kerala State Committee,164144,116553,71.00%,29079,24.90%,UDF,Urban
+Manjeshwar,1,GEN,Kasaragod,P B Abdul Razak,Muslim League Kerala State Committee,176817,132973,75.20%,5828,4.40%,UDF,Rural
+Mankada,39,GEN,Malappuram,T.A.Ahmed Kabeer,Muslim League Kerala State Committee,164067,121247,73.90%,23593,19.50%,UDF,Rural
+Mannarkad,54,GEN,Palakkad,Advocate N. Samsudheen,Muslim League Kerala State Committee,166275,121195,72.90%,8270,6.80%,UDF,Rural
+Mattannur,15,GEN,Kannur,E.P.Jayarajan,Communist Party Of India (MARXIST),160711,132947,82.70%,30512,23.00%,LDF,Urban
+Mavelikara,109,SC,Alappuzha,R. Rajesh,Communist Party Of India (MARXIST),177797,133686,75.20%,5149,3.90%,LDF,Urban
+Muvattupuzha,86,GEN,Ernakulam,Joseph Vazhackkan,Indian National Congress,154469,116261,75.30%,5163,4.40%,UDF,Urban
+Nadapuram,22,GEN,Kozhikode,E.K.Vijayan,Communist Party Of India,179451,146430,81.60%,7546,5.20%,LDF,Rural
+Nattika,68,SC,Thrissur,Geetha Gopi,Communist Party Of India,179535,128582,71.60%,16054,12.50%,LDF,Rural
+Nedumangad,130,GEN,Thiruvananthapuram,Palode Ravi,Indian National Congress,175795,124907,71.10%,5030,4.00%,UDF,Urban
+Nemom,135,GEN,Thiruvananthapuram,V.Sivankutty,Communist Party Of India (MARXIST),172493,116474,67.50%,6415,5.50%,LDF,Rural
+Nenmara,59,GEN,Palakkad,V. Chenthamarakshan,Communist Party Of India (MARXIST),172069,134074,77.90%,8694,6.50%,LDF,Urban
+Neyyattinkara,140,GEN,Thiruvananthapuram,R Selvaraj,Communist Party Of India (MARXIST),157851,111698,70.80%,6702,6.00%,LDF,Urban
+Nilambur,35,GEN,Malappuram,Aryadan Mohammed,Indian National Congress,174945,136358,77.90%,5598,4.10%,UDF,Rural
+Ollur,66,GEN,Thrissur,M.P. Vincent,Indian National Congress,176875,131718,74.50%,6247,4.70%,UDF,Urban
+Ottapalam,52,GEN,Palakkad,M. Hamza,Communist Party Of India (MARXIST),175065,131434,75.10%,13203,10.00%,LDF,Urban
+Pala,93,GEN,Kottayam,K.M.Mani,Kerala Congress(M),169192,124619,73.70%,5259,4.20%,UDF,Urban
+Palakkad,56,GEN,Palakkad,Shafi Parambil,Indian National Congress,154391,112347,72.80%,7403,6.60%,UDF,Urban
+Parassala,137,GEN,Thiruvananthapuram,A.T. George,Indian National Congress,188442,135211,71.80%,505,0.40%,UDF,Rural
+Paravur,78,GEN,Ernakulam,Adv.V.D.Satheesan,Indian National Congress,171172,144124,84.20%,11349,7.90%,UDF,Urban
+Pathanapuram,120,GEN,Kollam,K.B Ganesh Kumar,Kerala Congress (B),172960,128367,74.20%,20402,15.90%,UDF,Rural
+Pattambi,50,GEN,Palakkad,C.P.Mohammed,Indian National Congress,153714,117818,76.60%,12475,10.60%,UDF,Urban
+Payyannur,6,GEN,Kannur,C.Krishnan,Communist Party Of India (MARXIST),158613,130666,82.40%,32124,24.60%,LDF,Urban
+Peerumade,92,GEN,Idukki,E. S. Bijimol,Communist Party Of India,165380,115204,69.70%,4777,4.10%,LDF,Rural
+Perambra,24,GEN,Kozhikode,K. Kunhammad Master,Communist Party Of India (MARXIST),159699,135334,84.70%,15269,11.30%,LDF,Rural
+Peravoor,16,GEN,Kannur,Adv.Sunny Joseph,Indian National Congress,145983,116813,80.00%,3440,2.90%,UDF,Rural
+Perinthalmanna,38,GEN,Malappuram,Manjalamkuzhi Ali,Muslim League Kerala State Committee,165043,133735,81.00%,9589,7.20%,UDF,Urban
+Perumbavoor,74,GEN,Ernakulam,Saju Paul,Communist Party Of India (MARXIST),154432,125739,81.40%,3382,2.70%,LDF,Urban
+Piravom,85,GEN,Ernakulam,T. M. Jacob,Kerala Congress (Jacob),176352,139928,79.30%,157,0.10%,UDF,Urban
+Ponnani,48,GEN,Malappuram,P.Sreeramakrishnan,Communist Party Of India (MARXIST),158680,121158,76.40%,4101,3.40%,LDF,Urban
+Poonjar,101,GEN,Kottayam,"P C George, Plathottam",Kerala Congress(M),167928,117809,70.20%,15704,13.30%,UDF,Rural
+Punalur,121,GEN,Kollam,Adv.K.Raju,Communist Party Of India,187071,133245,71.20%,18005,13.50%,LDF,Urban
+Puthukkad,71,GEN,Thrissur,Prof: C. Raveendranath,Communist Party Of India (MARXIST),176055,138251,78.50%,26482,19.20%,LDF,Urban
+Puthuppally,98,GEN,Kottayam,Oommen Chandy,Indian National Congress,157222,117035,74.40%,33255,28.40%,UDF,Urban
+Quilandy,23,GEN,Kozhikode,K.Dasan,Communist Party Of India (MARXIST),166654,136394,81.80%,4139,3.00%,LDF,Urban
+Ranni,112,GEN,Pathanamthitta,Raju Abrham,Communist Party Of India (MARXIST),175669,120361,68.50%,6614,5.50%,LDF,Rural
+Shornur,51,GEN,Palakkad,K.S.Saleekha,Communist Party Of India (MARXIST),163885,120260,73.40%,13493,11.20%,LDF,Urban
+Sulthanbathery,18,ST,Wayanad,I.C Balakrishnan,Indian National Congress,198645,145512,73.30%,7583,5.20%,UDF,Rural
+Taliparamba,8,GEN,Kannur,James Mathew,Communist Party Of India (MARXIST),174788,144363,82.60%,27861,19.30%,LDF,Urban
+Tanur,44,GEN,Malappuram,Abdurahiman Randathani,Muslim League Kerala State Committee,138095,104106,75.40%,9433,9.10%,UDF,Urban
+Tarur,57,SC,Palakkad,A. K. Balan,Communist Party Of India (MARXIST),149389,112288,75.20%,25756,22.90%,LDF,Rural
+Thalassery,13,GEN,Kannur,Kodiyeri Balakrishnan,Communist Party Of India (MARXIST),149689,117763,78.70%,26509,22.50%,LDF,Urban
+Thavanur,47,GEN,Malappuram,Dr.K.T. Jaleel,Independent,156317,122297,78.20%,6854,5.60%,IND,Rural
+Thiruvalla,111,GEN,Pathanamthitta,Adv Mathew T Thomas,Janata Dal (Secular),193874,126642,65.30%,10767,8.50%,LDF,Urban
+Thiruvambady,32,GEN,Kozhikode,C Moyinkutty,Muslim League Kerala State Committee,145763,115754,79.40%,3833,3.30%,UDF,Rural
+Thiruvananthapuram,134,GEN,Thiruvananthapuram,Adv.V.S.Sivakumar,Indian National Congress,177442,107092,60.40%,5352,5.00%,UDF,Urban
+Thodupuzha,90,GEN,Idukki,P.J.Joseph,Kerala Congress(M),177529,127738,72.00%,22868,17.90%,UDF,Urban
+Thrikkakara,83,GEN,Ernakulam,Benny Behanan,Indian National Congress,159877,117853,73.70%,22406,19.00%,UDF,Urban
+Thripunithura,81,GEN,Ernakulam,K.Babu,Indian National Congress,171624,130979,76.30%,15778,12.00%,UDF,Urban
+Thrissur,67,GEN,Thrissur,Adv.Therambil Ramakrishnan,Indian National Congress,161896,112794,69.70%,16169,14.30%,UDF,Urban
+Thrithala,49,GEN,Palakkad,Adv.V.T. Balram,Indian National Congress,155638,122120,78.50%,3197,2.60%,UDF,Rural
+Tirur,45,GEN,Malappuram,C Mammootty,Muslim League Kerala State Committee,166314,126353,76.00%,23566,18.70%,UDF,Urban
+Tirurangadi,43,GEN,Malappuram,P.K.Abdu Rabb,Muslim League Kerala State Committee,152896,100323,65.60%,30208,30.10%,UDF,Rural
+Trikaripur,5,GEN,Kasaragod,K Kunhiraman,Communist Party Of India (MARXIST),169761,135988,80.10%,8765,6.40%,LDF,Rural
+Udma,3,GEN,Kasaragod,K.Kunhiraman,Communist Party Of India (MARXIST),173529,128626,74.10%,11380,8.80%,LDF,Rural
+Udumbanchola,89,GEN,Idukki,K.K.Jayachandran,Communist Party Of India (MARXIST),153563,110563,72.00%,9833,8.90%,LDF,Rural
+Vadakara,20,GEN,Kozhikode,C.K.Nanu,Janata Dal (Secular),141576,114267,80.70%,847,0.70%,LDF,Urban
+Vaikom,95,SC,Kottayam,K. Ajith,Communist Party Of India,153672,121265,78.90%,10568,8.70%,LDF,Urban
+Vallikkunnu,42,GEN,Malappuram,Adv.K.N.A.Khader,Muslim League Kerala State Committee,156309,113304,72.50%,18122,16.00%,UDF,Urban
+Vamanapuram,131,GEN,Thiruvananthapuram,Koliakode.N. Krishnan Nair,Communist Party Of India (MARXIST),174411,123376,70.70%,2236,1.80%,LDF,Rural
+Varkala,127,GEN,Thiruvananthapuram,Varkala Kahar,Indian National Congress,151930,110227,72.60%,10710,9.70%,UDF,Urban
+Vattiyoorkavu,133,GEN,Thiruvananthapuram,K.Muralidharan,Indian National Congress,175398,112637,64.20%,16167,14.40%,UDF,Urban
+Vengara,41,GEN,Malappuram,P.K.Kunhalikutty,Muslim League Kerala State Committee,144317,99530,69.00%,38237,38.40%,UDF,Rural
+Vypen,79,GEN,Ernakulam,S.Sarma,Communist Party Of India (MARXIST),152029,120726,79.40%,5242,4.30%,LDF,Urban
+Wadakkanchery,65,GEN,Thrissur,C.N.Balakrishnan,Indian National Congress,178019,139184,78.20%,6685,4.80%,UDF,Urban
+Wandoor,36,SC,Malappuram,A.P.Anilkumar,Indian National Congress,180715,132610,73.40%,28919,21.80%,UDF,Rural
